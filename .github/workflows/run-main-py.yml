@@ -2,16 +2,23 @@ name: Extract VPN Configs (User Client)
 
 on:
   schedule:
-    # هر ساعت از ۸ صبح تا نیمه‌شب تهران
-    - cron: '30 4-20 * * *'
+    # هر ساعت از ۸ صبح تا نیمه‌شب تهران = 04:37 تا 20:37 UTC
+    # دقیقه 37 عمدا فرد انتخاب شده تا توی پیک شلوغی 0 و 30 نیفته
+    - cron: '37 4-20 * * *'
     
-  workflow_dispatch: # اجازه اجرای دستی
+  workflow_dispatch:
 
 jobs:
   run-script:
     runs-on: ubuntu-latest
     permissions:
-      contents: write # مجوز برای پوش کردن تغییرات به مخزن
+      contents: write
+    # اگه ران قبلی هنوز در حال اجراست، ران جدید رو شروع نکن
+    # چون هر دو میرن سراغ همون کانال‌ها
+    concurrency:
+      group: extract-vpn-configs
+      cancel-in-progress: false
+    timeout-minutes: 50
 
     steps:
       - name: Checkout repository
@@ -24,9 +31,7 @@ jobs:
 
       - name: Download GeoIP Database
         run: |
-          
-          curl -L "https://github.com/Loyalsoldier/geoip/releases/latest/download/Country.mmdb" -o dbip-country-lite.mmdb
-          
+          curl -L --retry 3 "https://github.com/Loyalsoldier/geoip/releases/latest/download/Country.mmdb" -o dbip-country-lite.mmdb
           if [ ! -s dbip-country-lite.mmdb ]; then
             echo "::error::Downloaded dbip-country-lite.mmdb is empty or download failed!"
             exit 1
