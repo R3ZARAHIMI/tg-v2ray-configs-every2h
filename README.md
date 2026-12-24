@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Config%20Jo&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=کانفیگ%20جو&descSize=18&descAlignY=52"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=🍁%20Config%20Jo&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=کانفیگ%20جو&descSize=18&descAlignY=52"/>
 
 <br/>
 
@@ -10,7 +10,10 @@
 
 [![Stars](https://img.shields.io/github/stars/r3zarahimi/tg-v2ray-configs-every2h?style=for-the-badge&logo=github&color=yellow)](https://github.com/r3zarahimi/tg-v2ray-configs-every2h/stargazers)
 [![Forks](https://img.shields.io/github/forks/r3zarahimi/tg-v2ray-configs-every2h?style=for-the-badge&logo=git&color=blue)](https://github.com/r3zarahimi/tg-v2ray-configs-every2h/network/members)
-[![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](#)
+
+<br/>
+
+**[فارسی](#-معرفی)** | **[English](#-overview)**
 
 </div>
 
@@ -28,7 +31,7 @@
 
 <div align="center">
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" width="30"/> سابسکرایب‌های اصلی | Main Subscriptions
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" width="30"/> سابسکرایب‌های اصلی
 
 </div>
 
@@ -37,10 +40,10 @@
 <table align="center" width="100%">
 <thead>
 <tr>
-<th align="center" width="80">QR</th>
-<th align="center">عنوان / Title</th>
-<th align="center" width="420">لینک / Link</th>
-<th align="center" width="80">کپی</th>
+<th align="center">QR Code</th>
+<th align="center">عنوان</th>
+<th align="center">لینک</th>
+<th align="center">کپی</th>
 </tr>
 </thead>
 <tbody>
@@ -48,20 +51,20 @@
 <!-- Main Subscription -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt" width="100"/>
 </a>
 </td>
 <td align="center">
 <b>سابسکرایب اصلی</b><br/>
-<sub>Main (Recommended)</sub>
+<sub>(پیشنهادی)</sub>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -69,20 +72,20 @@
 <!-- Light Subscription -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt" width="100"/>
 </a>
 </td>
 <td align="center">
 <b>سابسکرایب لایت</b><br/>
-<sub>Light (Last 2h)</sub>
+<sub>(۲ ساعت اخیر)</sub>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -90,20 +93,20 @@
 <!-- No Cloudflare -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt" width="100"/>
 </a>
 </td>
 <td align="center">
 <b>بدون کلودفلر</b><br/>
-<sub>No Cloudflare IPs</sub>
+<sub>(بدون آی‌پی CF)</sub>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -111,20 +114,20 @@
 <!-- Weekly Archive -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt" width="100"/>
 </a>
 </td>
 <td align="center">
 <b>آرشیو هفتگی</b><br/>
-<sub>Weekly Archive (7-day)</sub>
+<sub>(۷ روزه)</sub>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -136,7 +139,7 @@
 
 <div align="center">
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="30"/> فرمت سایر کلاینت‌ها | Other Client Formats
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="30"/> فرمت سایر کلاینت‌ها
 
 </div>
 
@@ -145,10 +148,10 @@
 <table align="center" width="100%">
 <thead>
 <tr>
-<th align="center" width="80">QR</th>
-<th align="center">فرمت / Format</th>
-<th align="center" width="420">لینک / Link</th>
-<th align="center" width="80">کپی</th>
+<th align="center">QR Code</th>
+<th align="center">فرمت</th>
+<th align="center">لینک</th>
+<th align="center">کپی</th>
 </tr>
 </thead>
 <tbody>
@@ -156,19 +159,19 @@
 <!-- Clash YAML -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/Clash-YAML-blue?style=flat-square&logo=yaml&logoColor=white"/>
+<img src="https://img.shields.io/badge/Clash-YAML-blue?style=for-the-badge&logo=yaml&logoColor=white"/>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -176,19 +179,19 @@
 <!-- Sing-box JSON -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/Sing--box-JSON-orange?style=flat-square&logo=json&logoColor=white"/>
+<img src="https://img.shields.io/badge/Sing--box-JSON-orange?style=for-the-badge&logo=json&logoColor=white"/>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -200,7 +203,7 @@
 
 <div align="center">
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="30"/> سابسکرایب بر اساس کشور | Country-Based
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="30"/> سابسکرایب بر اساس کشور
 
 </div>
 
@@ -209,10 +212,10 @@
 <table align="center" width="100%">
 <thead>
 <tr>
-<th align="center" width="80">QR</th>
-<th align="center">کشور / Country</th>
-<th align="center" width="420">لینک / Link</th>
-<th align="center" width="80">کپی</th>
+<th align="center">QR Code</th>
+<th align="center">کشور</th>
+<th align="center">لینک</th>
+<th align="center">کپی</th>
 </tr>
 </thead>
 <tbody>
@@ -220,19 +223,19 @@
 <!-- USA -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://flagcdn.com/24x18/us.png"/> <b>آمریکا</b> | United States
+<img src="https://flagcdn.com/32x24/us.png"/> <b>آمریکا</b>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -240,19 +243,19 @@
 <!-- Germany -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://flagcdn.com/24x18/de.png"/> <b>آلمان</b> | Germany
+<img src="https://flagcdn.com/32x24/de.png"/> <b>آلمان</b>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -260,19 +263,19 @@
 <!-- Netherlands -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://flagcdn.com/24x18/nl.png"/> <b>هلند</b> | Netherlands
+<img src="https://flagcdn.com/32x24/nl.png"/> <b>هلند</b>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -280,19 +283,19 @@
 <!-- UK -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://flagcdn.com/24x18/gb.png"/> <b>انگلیس</b> | United Kingdom
+<img src="https://flagcdn.com/32x24/gb.png"/> <b>انگلیس</b>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -300,19 +303,19 @@
 <!-- France -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://flagcdn.com/24x18/fr.png"/> <b>فرانسه</b> | France
+<img src="https://flagcdn.com/32x24/fr.png"/> <b>فرانسه</b>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -320,19 +323,19 @@
 <!-- Finland -->
 <tr>
 <td align="center">
-<a href="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt">
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt" width="50"/>
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt" width="100"/>
 </a>
 </td>
 <td align="center">
-<img src="https://flagcdn.com/24x18/fi.png"/> <b>فنلاند</b> | Finland
+<img src="https://flagcdn.com/32x24/fi.png"/> <b>فنلاند</b>
 </td>
 <td align="left">
 <code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt</code>
 </td>
 <td align="center">
 <a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt">
-<img src="https://img.shields.io/badge/Copy-00C853?style=flat-square&logo=copy&logoColor=white" alt="copy"/>
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
 </a>
 </td>
 </tr>
@@ -344,88 +347,378 @@
 
 <div align="center">
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="30"/> نحوه استفاده | How to Use
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="30"/> نحوه استفاده
 
 </div>
 
 <br/>
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<div dir="rtl" align="right">
-
-### راهنمای فارسی
+<div dir="rtl" align="center">
 
 **۱.** یکی از لینک‌های بالا را کپی کنید
 
-**۲.** اپلیکیشن V2Ray خود را باز کنید:
-- **v2rayNG** (Android)
-- **Streisand** (iOS)
-- **v2rayN** (Windows)
-- **Qv2ray** (Linux/macOS)
+**۲.** اپلیکیشن V2Ray خود را باز کنید (v2rayNG, Streisand, v2rayN, Qv2ray)
 
-**۳.** به بخش **سابسکرایب** بروید
-
-**۴.** لینک را جایگذاری و ذخیره کنید
-
-**۵.** کانفیگ‌ها به‌روزرسانی می‌شوند
+**۳.** به بخش **سابسکرایب** بروید و لینک را جایگذاری کنید
 
 </div>
 
+---
+
+<br/><br/>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=🍁%20Config%20Jo&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=35"/>
+
+<br/>
+
+[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Auto Update](https://img.shields.io/badge/Auto_Update-Every_2h-00C853?style=for-the-badge&logo=clockify&logoColor=white)](#)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Enabled-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](#)
+
+[![Stars](https://img.shields.io/github/stars/r3zarahimi/tg-v2ray-configs-every2h?style=for-the-badge&logo=github&color=yellow)](https://github.com/r3zarahimi/tg-v2ray-configs-every2h/stargazers)
+[![Forks](https://img.shields.io/github/forks/r3zarahimi/tg-v2ray-configs-every2h?style=for-the-badge&logo=git&color=blue)](https://github.com/r3zarahimi/tg-v2ray-configs-every2h/network/members)
+
+</div>
+
+---
+
+## Overview
+
+**Config Jo** is a smart Python script that automatically — every hour — scans selected Telegram channels and groups, extracting active **V2Ray** configurations into clean, ready-to-use subscription files.
+
+---
+
+<div align="center">
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" width="30"/> Main Subscriptions
+
+</div>
+
+<br/>
+
+<table align="center" width="100%">
+<thead>
+<tr>
+<th align="center">QR Code</th>
+<th align="center">Title</th>
+<th align="center">Link</th>
+<th align="center">Copy</th>
+</tr>
+</thead>
+<tbody>
+
+<!-- Main Subscription -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt" width="100"/>
+</a>
 </td>
-<td width="50%" valign="top">
-
-### English Guide
-
-**1.** Copy one of the subscription links above
-
-**2.** Open your V2Ray client:
-- **v2rayNG** (Android)
-- **Streisand** (iOS)
-- **v2rayN** (Windows)
-- **Qv2ray** (Linux/macOS)
-
-**3.** Navigate to **Subscription** settings
-
-**4.** Paste the link and save
-
-**5.** Configs will be automatically updated
-
+<td align="center">
+<b>Main Subscription</b><br/>
+<sub>(Recommended)</sub>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
 </td>
 </tr>
+
+<!-- Light Subscription -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<b>Light Subscription</b><br/>
+<sub>(Last 2 hours)</sub>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+<!-- No Cloudflare -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<b>No Cloudflare</b><br/>
+<sub>(Without CF IPs)</sub>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+<!-- Weekly Archive -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<b>Weekly Archive</b><br/>
+<sub>(7-day)</sub>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/conf-week.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+</tbody>
 </table>
 
 ---
 
 <div align="center">
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Warning.png" width="30"/> هشدار | Disclaimer
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="30"/> Other Client Formats
+
+</div>
 
 <br/>
 
-<table>
+<table align="center" width="100%">
+<thead>
 <tr>
-<td align="center" style="padding: 20px;">
+<th align="center">QR Code</th>
+<th align="center">Format</th>
+<th align="center">Link</th>
+<th align="center">Copy</th>
+</tr>
+</thead>
+<tbody>
 
-این پروژه صرفاً کانفیگ‌های عمومی منتشر شده در تلگرام را جمع‌آوری می‌کند.
+<!-- Clash YAML -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Clash-YAML-blue?style=for-the-badge&logo=yaml&logoColor=white"/>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config-jo.yaml">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
 
-ما **مالک یا اداره‌کننده** هیچ‌یک از سرورهای لیست شده **نیستیم**.
+<!-- Sing-box JSON -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Sing--box-JSON-orange?style=for-the-badge&logo=json&logoColor=white"/>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.json">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
 
-استفاده با مسئولیت خودتان است.
+</tbody>
+</table>
 
 ---
 
-This project only aggregates publicly available configurations shared on Telegram.
+<div align="center">
 
-We do **not** own or operate any of the servers listed.
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="30"/> Country-Based Subscriptions
 
-Use at your own risk.
+</div>
 
+<br/>
+
+<table align="center" width="100%">
+<thead>
+<tr>
+<th align="center">QR Code</th>
+<th align="center">Country</th>
+<th align="center">Link</th>
+<th align="center">Copy</th>
+</tr>
+</thead>
+<tbody>
+
+<!-- USA -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://flagcdn.com/32x24/us.png"/> <b>United States</b>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-US.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
 </td>
 </tr>
+
+<!-- Germany -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://flagcdn.com/32x24/de.png"/> <b>Germany</b>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-DE.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+<!-- Netherlands -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://flagcdn.com/32x24/nl.png"/> <b>Netherlands</b>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-NL.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+<!-- UK -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://flagcdn.com/32x24/gb.png"/> <b>United Kingdom</b>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-UK.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+<!-- France -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://flagcdn.com/32x24/fr.png"/> <b>France</b>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FR.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+<!-- Finland -->
+<tr>
+<td align="center">
+<a href="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt" width="100"/>
+</a>
+</td>
+<td align="center">
+<img src="https://flagcdn.com/32x24/fi.png"/> <b>Finland</b>
+</td>
+<td align="left">
+<code>https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt</code>
+</td>
+<td align="center">
+<a href="https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regions/conf-FI.txt">
+<img src="https://img.shields.io/badge/Copy-00C853?style=for-the-badge&logo=copy&logoColor=white" alt="copy"/>
+</a>
+</td>
+</tr>
+
+</tbody>
 </table>
+
+---
+
+<div align="center">
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="30"/> How to Use
+
+<br/>
+
+**1.** Copy one of the subscription links above
+
+**2.** Open your V2Ray client (v2rayNG, Streisand, v2rayN, Qv2ray)
+
+**3.** Navigate to **Subscription** settings and paste the link
 
 </div>
 
