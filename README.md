@@ -242,13 +242,53 @@ https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regio
 
 </div>
 
+<br/>
+
+<div dir="rtl" align="right">
+
+### اپلیکیشن‌های پیشنهادی
+
+| پلتفرم | اپلیکیشن | لینک دانلود |
+|:---:|:---:|:---:|
+| **Android** | **Hiddify Next** (پیشنهادی) | [GitHub](https://github.com/hiddify/hiddify-next/releases) / [Play Store](https://play.google.com/store/apps/details?id=app.hiddify.com) |
+| Android | v2rayNG | [GitHub](https://github.com/2dust/v2rayNG/releases) |
+| **iOS** | **Hiddify** (پیشنهادی) | [App Store](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532) |
+| iOS | Streisand | [App Store](https://apps.apple.com/us/app/streisand/id6450534064) |
+| **Windows** | **Hiddify Next** (پیشنهادی) | [GitHub](https://github.com/hiddify/hiddify-next/releases) |
+| Windows | v2rayN | [GitHub](https://github.com/2dust/v2rayN/releases) |
+| **macOS** | **Hiddify Next** (پیشنهادی) | [GitHub](https://github.com/hiddify/hiddify-next/releases) |
+| **Linux** | **Hiddify Next** (پیشنهادی) | [GitHub](https://github.com/hiddify/hiddify-next/releases) |
+| Linux | Qv2ray | [GitHub](https://github.com/Qv2ray/Qv2ray/releases) |
+
+</div>
+
+<br/>
+
+<div dir="rtl" align="right">
+
+### راهنمای اتصال با Hiddify Next
+
+**۱.** اپلیکیشن **Hiddify Next** را از لینک‌های بالا دانلود و نصب کنید
+
+**۲.** یکی از لینک‌های سابسکرایب را کپی کنید
+
+**۳.** وارد اپلیکیشن شوید و روی **+** یا **Add Profile** بزنید
+
+**۴.** گزینه **Add from clipboard** را انتخاب کنید
+
+**۵.** پروفایل اضافه می‌شود و کانفیگ‌ها به‌روزرسانی می‌شوند
+
+**۶.** روی دکمه **Connect** بزنید و متصل شوید
+
+</div>
+
+<br/>
+
 <div dir="rtl" align="center">
 
-**۱.** یکی از لینک‌های بالا را کپی کنید
-
-**۲.** اپلیکیشن V2Ray خود را باز کنید (v2rayNG, Streisand, v2rayN, Qv2ray)
-
-**۳.** به بخش **سابسکرایب** بروید و لینک را جایگذاری کنید
+> **چرا Hiddify پیشنهاد می‌شود؟**
+> 
+> رابط کاربری ساده و فارسی | به‌روزرسانی خودکار | پشتیبانی از تمام پروتکل‌ها | چند پلتفرمی
 
 </div>
 
@@ -492,13 +532,47 @@ https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/regio
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="30"/> How to Use
 
+</div>
+
 <br/>
 
-**1.** Copy one of the subscription links above
+### Recommended Apps
 
-**2.** Open your V2Ray client (v2rayNG, Streisand, v2rayN, Qv2ray)
+| Platform | App | Download |
+|:---:|:---:|:---:|
+| **Android** | **Hiddify Next** (Recommended) | [GitHub](https://github.com/hiddify/hiddify-next/releases) / [Play Store](https://play.google.com/store/apps/details?id=app.hiddify.com) |
+| Android | v2rayNG | [GitHub](https://github.com/2dust/v2rayNG/releases) |
+| **iOS** | **Hiddify** (Recommended) | [App Store](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532) |
+| iOS | Streisand | [App Store](https://apps.apple.com/us/app/streisand/id6450534064) |
+| **Windows** | **Hiddify Next** (Recommended) | [GitHub](https://github.com/hiddify/hiddify-next/releases) |
+| Windows | v2rayN | [GitHub](https://github.com/2dust/v2rayN/releases) |
+| **macOS** | **Hiddify Next** (Recommended) | [GitHub](https://github.com/hiddify/hiddify-next/releases) |
+| **Linux** | **Hiddify Next** (Recommended) | [GitHub](https://github.com/hiddify/hiddify-next/releases) |
+| Linux | Qv2ray | [GitHub](https://github.com/Qv2ray/Qv2ray/releases) |
 
-**3.** Navigate to **Subscription** settings and paste the link
+<br/>
+
+### Setup Guide (Hiddify Next)
+
+**1.** Download and install **Hiddify Next** from the links above
+
+**2.** Copy one of the subscription links
+
+**3.** Open the app and tap **+** or **Add Profile**
+
+**4.** Select **Add from clipboard**
+
+**5.** The profile will be added and configs will update automatically
+
+**6.** Tap **Connect** to start
+
+<br/>
+
+<div align="center">
+
+> **Why Hiddify?**
+> 
+> Simple UI | Auto-update | All protocols supported | Cross-platform
 
 </div>
 
