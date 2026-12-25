@@ -532,6 +532,8 @@ class V2RayExtractor:
                 if not headers.get('Host'):
                     headers['Host'] = p['server']
             if p.get('reality-opts') and len(p['reality-opts'].get('public-key') or '') < 43: continue
+            if str(p.get('encryption') or '').lower() in ('', 'none'):
+                p.pop('encryption', None)
 
             key = self._endpoint_key(p)
             if key in seen_keys: continue
