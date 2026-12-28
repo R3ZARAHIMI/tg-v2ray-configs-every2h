@@ -55,15 +55,17 @@ sniffer:
       - 2087
       - 2096
 proxies:
-- name: DE 💥Config_jo-01
+- name: NL 💥Config_jo-01
   type: hysteria2
-  server: 31.76.27.151
-  port: 48295
-  password: 5wnfo81jw35128k0
-  sni: 31.76.27.151
+  server: deltakronecker.loc.cc
+  port: 443
+  password: user1
+  sni: deltakronecker.loc.cc
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
+  obfs: gecko
+  obfs-password: gd30JyKpLwHx7nLenfvr
+  alpn:
+  - h3
   network: tcp
 - name: FR 💥Config_jo-02
   type: ss
@@ -75,7 +77,7 @@ proxies:
   network: tcp
 - name: DE 💥Config_jo-03
   type: ss
-  server: 3.77.54.133
+  server: 3.70.112.17
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -83,37 +85,13 @@ proxies:
   network: tcp
 - name: DE 💥Config_jo-04
   type: ss
-  server: 3.69.231.117
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  network: tcp
-- name: DE 💥Config_jo-05
-  type: ss
-  server: 3.70.112.17
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  network: tcp
-- name: DE 💥Config_jo-06
-  type: ss
   server: 8.209.110.41
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
   network: tcp
-- name: DE 💥Config_jo-07
-  type: ss
-  server: 8.209.84.200
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  network: tcp
-- name: IE 💥Config_jo-08
+- name: IE 💥Config_jo-05
   type: ss
   server: 108.129.235.95
   port: 443
@@ -121,7 +99,7 @@ proxies:
   password: C1x3Ctb6zh3a8Q4XdzzysSfljLpV53eIEn4MKj71CoQ=
   udp: true
   network: tcp
-- name: IE 💥Config_jo-09
+- name: IE 💥Config_jo-06
   type: ss
   server: 54.247.204.119
   port: 443
@@ -129,7 +107,15 @@ proxies:
   password: HD5Ymi7yE8XPpG1WXEEyZyy/jLCQeVdwpNfCWbKN7rU=
   udp: true
   network: tcp
-- name: IE 💥Config_jo-10
+- name: IE 💥Config_jo-07
+  type: ss
+  server: 108.130.99.113
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: I93wFuJExzHqGU4ITlMnP2hBDGdPKfbySEzIc8bW2qY=
+  udp: true
+  network: tcp
+- name: IE 💥Config_jo-08
   type: ss
   server: 34.245.145.19
   port: 443
@@ -137,47 +123,15 @@ proxies:
   password: mSWFe+EQZHV6hoiALEeGn/8fA3LWPy/3KbOAgLZYy10=
   udp: true
   network: tcp
-- name: IR 💥Config_jo-11
+- name: CA 💥Config_jo-09
   type: ss
-  server: pp.pasmazy1.ir
-  port: 1212
-  cipher: 2022-blake3-aes-256-gcm
-  password: DnY3t52gmxtlsyIlTbAgFpMbAXwIJ5L0AjRfCDt4Tak=:zYR+OwfMcZFhFFWJa5kbRnzK5Cieojhn9jT1Znkuw+g=
-  udp: true
-  network: tcp
-- name: IR 💥Config_jo-12
-  type: ss
-  server: afg.pasmazy1.ir
-  port: 5555
+  server: 198.100.154.175
+  port: 8080
   cipher: chacha20-ietf-poly1305
-  password: xVXHBAe90rb155hka5tyZkunnpMFQUz3
+  password: 9dtksxhydjbjkg0w
   udp: true
   network: tcp
-- name: IR 💥Config_jo-13
-  type: ss
-  server: mm.pasmazy1.ir
-  port: 3344
-  cipher: chacha20-ietf-poly1305
-  password: xVXHBAe90rb155hka5tyZkunnpMFQUz3
-  udp: true
-  network: tcp
-- name: NL 💥Config_jo-14
-  type: ss
-  server: c3.nastuh.link
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: y7KeRTzmH0vXT2kp
-  udp: true
-  network: tcp
-- name: AT 💥Config_jo-15
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-  network: tcp
-- name: DE 💥Config_jo-16
+- name: DE 💥Config_jo-10
   type: ss
   server: mojigr.fusetea.ir
   port: 1202
@@ -185,15 +139,7 @@ proxies:
   password: IqNFqkfpV4fjjKtsLCIGzFGINaeUOKrb
   udp: true
   network: tcp
-- name: NL 💥Config_jo-17
-  type: ss
-  server: 193.29.139.168
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  udp: true
-  network: tcp
-- name: NL 💥Config_jo-18
+- name: NL 💥Config_jo-11
   type: ss
   server: 193.29.139.212
   port: 8080
@@ -201,7 +147,7 @@ proxies:
   password: QCXDxuDlTTMD7jtgHUjIoj
   udp: true
   network: tcp
-- name: IR 💥Config_jo-19
+- name: IR 💥Config_jo-12
   type: ss
   server: ssh.quickpl.ir
   port: 8443
@@ -209,7 +155,7 @@ proxies:
   password: TxD4AWXy_anoxtI_JEgH1KejU5FUOX1r
   udp: true
   network: tcp
-- name: IR 💥Config_jo-20
+- name: IR 💥Config_jo-13
   type: ss
   server: unknow1.quickpl.ir
   port: 8999
@@ -217,7 +163,7 @@ proxies:
   password: TxD4AWXy_anoxtI_JEgH1KejU5FUOX1r
   udp: true
   network: tcp
-- name: IR 💥Config_jo-21
+- name: IR 💥Config_jo-14
   type: ss
   server: unknow3.quickpl.ir
   port: 999
@@ -225,7 +171,7 @@ proxies:
   password: TxD4AWXy_anoxtI_JEgH1KejU5FUOX1r
   udp: true
   network: tcp
-- name: IE 💥Config_jo-22
+- name: IE 💥Config_jo-15
   type: ss
   server: 20.166.62.71
   port: 443
@@ -233,7 +179,7 @@ proxies:
   password: UKrAduaWojfwd8rT
   udp: true
   network: tcp
-- name: US 💥Config_jo-23
+- name: US 💥Config_jo-16
   type: ss
   server: 198.98.53.130
   port: 443
@@ -241,7 +187,7 @@ proxies:
   password: eDfN7SODQceIOmIAbtJJtK
   udp: true
   network: tcp
-- name: GB 💥Config_jo-24
+- name: GB 💥Config_jo-17
   type: ss
   server: 82.38.31.176
   port: 8080
@@ -249,7 +195,7 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
   network: tcp
-- name: GB 💥Config_jo-25
+- name: GB 💥Config_jo-18
   type: ss
   server: 82.38.31.184
   port: 8080
@@ -257,71 +203,7 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
   network: tcp
-- name: GB 💥Config_jo-26
-  type: ss
-  server: 82.38.31.194
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-27
-  type: ss
-  server: 82.38.31.214
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-28
-  type: ss
-  server: 82.38.31.217
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  network: tcp
-- name: LV 💥Config_jo-29
-  type: ss
-  server: 188.130.154.46.nip.io
-  port: 7341
-  cipher: chacha20-ietf-poly1305
-  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-30
-  type: ss
-  server: 82.38.31.157
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-31
-  type: ss
-  server: 82.38.31.162
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-32
-  type: ss
-  server: 82.38.31.46
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  network: tcp
-- name: FR 💥Config_jo-33
-  type: ss
-  server: 54.36.209.221
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: rvwD6ST56X0IqCVxinkkz7
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-34
+- name: GB 💥Config_jo-19
   type: ss
   server: 82.38.31.189
   port: 8080
@@ -329,7 +211,95 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
   network: tcp
-- name: PL 💥Config_jo-35
+- name: GB 💥Config_jo-20
+  type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  network: tcp
+- name: GB 💥Config_jo-21
+  type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  network: tcp
+- name: GB 💥Config_jo-22
+  type: ss
+  server: 82.38.31.214
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  network: tcp
+- name: GB 💥Config_jo-23
+  type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  network: tcp
+- name: LV 💥Config_jo-24
+  type: ss
+  server: 188.130.154.46.nip.io
+  port: 7341
+  cipher: chacha20-ietf-poly1305
+  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
+  udp: true
+  network: tcp
+- name: GB 💥Config_jo-25
+  type: ss
+  server: 82.38.31.157
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  network: tcp
+- name: GB 💥Config_jo-26
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  network: tcp
+- name: GB 💥Config_jo-27
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  network: tcp
+- name: FR 💥Config_jo-28
+  type: ss
+  server: 54.36.209.221
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: rvwD6ST56X0IqCVxinkkz7
+  udp: true
+  network: tcp
+- name: JP 💥Config_jo-29
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  network: tcp
+- name: JP 💥Config_jo-30
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+  network: tcp
+- name: PL 💥Config_jo-31
   type: ss
   server: pl.farvyboy.ir
   port: 16036
@@ -337,103 +307,7 @@ proxies:
   password: VQEf8SOBFdwthT9luG1+0W3Y9JWtoSdkPeSxTbm/NGs=
   udp: true
   network: tcp
-- name: BR 💥Config_jo-36
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: CH 💥Config_jo-37
-  type: ss
-  server: 134.195.199.19
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: CH 💥Config_jo-38
-  type: ss
-  server: 149.50.214.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: US 💥Config_jo-39
-  type: ss
-  server: 15.204.106.165
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: US 💥Config_jo-40
-  type: ss
-  server: 15.204.109.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: FR 💥Config_jo-41
-  type: ss
-  server: 162.19.28.118
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: FR 💥Config_jo-42
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: US 💥Config_jo-43
-  type: ss
-  server: 172.111.36.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-44
-  type: ss
-  server: 172.99.190.137
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: CH 💥Config_jo-45
-  type: ss
-  server: 186.190.215.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-46
-  type: ss
-  server: 198.244.167.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-47
-  type: ss
-  server: 198.244.202.140
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: GB 💥Config_jo-48
+- name: GB 💥Config_jo-32
   type: ss
   server: 198.244.212.134
   port: 19999
@@ -441,111 +315,87 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: GB 💥Config_jo-49
+- name: CH 💥Config_jo-33
   type: ss
-  server: 198.244.213.46
+  server: 134.195.199.19
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: US 💥Config_jo-50
+- name: CH 💥Config_jo-34
   type: ss
-  server: 216.106.178.233
+  server: 149.50.214.2
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: CH 💥Config_jo-51
+- name: US 💥Config_jo-35
   type: ss
-  server: 23.166.88.113
+  server: 162.251.61.151
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: CH 💥Config_jo-52
+- name: FR 💥Config_jo-36
   type: ss
-  server: 23.166.88.207
+  server: 167.17.64.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: CH 💥Config_jo-53
+- name: FR 💥Config_jo-37
   type: ss
-  server: 23.166.88.7
+  server: 172.99.189.181
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: GB 💥Config_jo-54
+- name: GB 💥Config_jo-38
   type: ss
-  server: 38.114.120.169
+  server: 198.244.167.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: US 💥Config_jo-55
+- name: GB 💥Config_jo-39
   type: ss
-  server: 38.22.17.94
+  server: 198.244.202.140
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: FR 💥Config_jo-56
+- name: US 💥Config_jo-40
   type: ss
-  server: 57.128.141.208
+  server: 23.154.136.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: US 💥Config_jo-57
+- name: FR 💥Config_jo-41
   type: ss
-  server: 66.163.122.95
+  server: 38.109.228.177
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: US 💥Config_jo-58
+- name: US 💥Config_jo-42
   type: ss
-  server: 67.220.71.124
+  server: 38.64.138.184
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: US 💥Config_jo-59
-  type: ss
-  server: 67.220.73.178
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: US 💥Config_jo-60
-  type: ss
-  server: 68.233.42.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: US 💥Config_jo-61
-  type: ss
-  server: 69.30.254.115
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  network: tcp
-- name: CH 💥Config_jo-62
+- name: CH 💥Config_jo-43
   type: ss
   server: 79.127.184.101
   port: 19999
@@ -553,7 +403,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: CH 💥Config_jo-63
+- name: CH 💥Config_jo-44
   type: ss
   server: 79.127.184.75
   port: 19999
@@ -561,7 +411,7 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: IL 💥Config_jo-64
+- name: IL 💥Config_jo-45
   type: ss
   server: 79.176.255.9
   port: 19999
@@ -569,19 +419,73 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
   network: tcp
-- name: ID 💥Config_jo-65
-  type: vless
-  server: 168.110.215.172
-  port: 8443
-  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+- name: CH 💥Config_jo-46
+  type: ss
+  server: elenaaaa.mosikharast.abrdns.com
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
+  network: tcp
+- name: US 💥Config_jo-47
+  type: ss
+  server: 38.114.114.143
+  port: 2376
+  cipher: aes-256-gcm
+  password: faBAoD54k87UJG7
+  udp: true
+  network: tcp
+- name: FR 💥Config_jo-48
+  type: trojan
+  server: eu1.px.enzonic.com
+  port: 21402
+  password: CiK7coMJSTGbfhRFYJGCDJQM
+  udp: true
+  sni: eu1.px.enzonic.com
+  network: tcp
+  alpn:
+  - h2
+  - http/1.1
+- name: US 💥Config_jo-49
+  type: trojan
+  server: 208.103.161.248
+  port: 443
+  password: m%69t%69vpn
+  udp: true
+  sni: shah.miti.lifeStyle
   network: ws
   ws-opts:
-    path: /
+    path: /mitivpn?
     headers:
-      Host: 168.110.215.172
-- name: CZ 💥Config_jo-66
+      Host: shah.miti.lifeStyle.
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+- name: US 💥Config_jo-50
+  type: trojan
+  server: 216.24.57.245
+  port: 443
+  password: m%69t%69vpn
+  udp: true
+  sni: shah.miti.lifeStyle
+  network: ws
+  ws-opts:
+    path: /mitivpn?
+    headers:
+      Host: shah.miti.lifeStyle.
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+- name: DE 💥Config_jo-51
+  type: trojan
+  server: vip.zetru.nl
+  port: 2083
+  password: xvwgZ8BFEJd4Cc%2Fhx5hatRpJhalFbeAfUgRX9nDK0GQ%3D
+  udp: true
+  sni: www.cloudflare.com
+  network: tcp
+  client-fingerprint: chrome
+- name: CZ 💥Config_jo-52
   type: vless
   server: arubcheck2.footballfantasyforum.com
   port: 8443
@@ -594,7 +498,7 @@ proxies:
   alpn:
   - h2
   - http/1.1
-- name: IR 💥Config_jo-67
+- name: IR 💥Config_jo-53
   type: vless
   server: melipars.netbazshop.ir
   port: 54405
@@ -603,7 +507,21 @@ proxies:
   tls: false
   network: tcp
   encryption: mlkem768x25519plus.native.0rtt.wfZxV8ylIGqMjLlRF1l3osx1lTw-RNICU0vO-miyJ0k
-- name: DE 💥Config_jo-68
+- name: RU 💥Config_jo-54
+  type: vless
+  server: 85.192.31.110
+  port: 11443
+  uuid: 05522c21-2c05-47eb-824c-75aaa8f2b718
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: library.noralvio.com
+  reality-opts:
+    public-key: 7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0
+    short-id: c51cb1633e08f229
+- name: DE 💥Config_jo-55
   type: vless
   server: london1.herfeishoo20.com
   port: 443
@@ -615,7 +533,7 @@ proxies:
     path: /
     headers:
       Host: london1.herfeishoo20.com
-- name: CLOUDFLARE 💥Config_jo-69
+- name: CLOUDFLARE 💥Config_jo-56
   type: vless
   server: 104.17.148.22
   port: 8443
@@ -631,7 +549,7 @@ proxies:
       Host: tr63.msi-tech.ir
   alpn:
   - http/1.1
-- name: TR 💥Config_jo-70
+- name: TR 💥Config_jo-57
   type: vless
   server: 77.92.157.140
   port: 443
@@ -644,7 +562,33 @@ proxies:
   reality-opts:
     public-key: 0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck
     short-id: 69b5e8164bb0a4
-- name: PL 💥Config_jo-71
+- name: DE 💥Config_jo-58
+  type: vless
+  server: 141.147.61.235
+  port: 26261
+  uuid: 0a66dfee-7f0c-4a19-b2de-ba632facc32e
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
+- name: NL 💥Config_jo-59
+  type: vless
+  server: 167.17.33.127
+  port: 49448
+  uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: tcp
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+    short-id: 896ca4
+- name: PL 💥Config_jo-60
   type: vless
   server: 144.31.2.26
   port: 443
@@ -657,7 +601,7 @@ proxies:
   servername: gmb2.khinikadze.com
   reality-opts:
     public-key: bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As
-- name: CA 💥Config_jo-72
+- name: CA 💥Config_jo-61
   type: vless
   server: 16.52.223.57
   port: 443
@@ -673,7 +617,7 @@ proxies:
       Host: aws12-4383.ir-learn.com
   alpn:
   - http/1.1
-- name: CA 💥Config_jo-73
+- name: CA 💥Config_jo-62
   type: vless
   server: aws12-4383.ir-learn.com
   port: 443
@@ -689,7 +633,35 @@ proxies:
       Host: aws12-4383.ir-learn.com
   alpn:
   - http/1.1
-- name: US 💥Config_jo-74
+- name: DE 💥Config_jo-63
+  type: vless
+  server: vip.zetru.nl
+  port: 443
+  uuid: 12987712-d3ff-45ec-add7-8dca1bb0da6a
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: tcp
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: e34kFLeA5FSqCrQlkMZbNpmstAeEfVHFkm_rktERrEs
+    short-id: 25e80c155e63d3
+- name: DE 💥Config_jo-64
+  type: vless
+  server: vip.zetru.nl
+  port: 8443
+  uuid: 12987712-d3ff-45ec-add7-8dca1bb0da6a
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: tcp
+  servername: vip.zetru.nl
+  encryption: mlkem768x25519plus.native.0rtt.B2QJmZNRgK9sIPvtfXz8EKpVWPaW-VCWshmOODPDwEA
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+- name: US 💥Config_jo-65
   type: vless
   server: 195.211.98.43
   port: 443
@@ -702,33 +674,23 @@ proxies:
   reality-opts:
     public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
     short-id: 9c56fddf237e8eaf
-- name: IR 💥Config_jo-75
+- name: GB 💥Config_jo-66
   type: vless
-  server: dl.tak2.uploadeliasiran02.ir
-  port: 8443
-  uuid: 1bcfc840-a5ad-4a7e-8920-1788ffaacf28
+  server: 51.24.252.205
+  port: 443
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
   udp: true
   tls: true
   client-fingerprint: chrome
-  network: tcp
-  servername: play.google.com
-  reality-opts:
-    public-key: 9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ
-    short-id: 39b301abbc615e74
-- name: RU 💥Config_jo-76
-  type: vless
-  server: g2de.velnix-services.ir
-  port: 1080
-  uuid: 250865f0-4a0f-4e2e-8d14-4c39a25d0bef
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: www6.gameservice-iramn3.com
-  reality-opts:
-    public-key: qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI
-    short-id: 307eb35dbf3a5385
-- name: FR 💥Config_jo-77
+  network: ws
+  servername: aws94-bffb.ir-learn.com
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+    headers:
+      Host: aws94-bffb.ir-learn.com
+  alpn:
+  - http/1.1
+- name: FR 💥Config_jo-67
   type: vless
   server: 152.228.162.19
   port: 80
@@ -740,7 +702,108 @@ proxies:
     path: /vless/
     headers:
       Host: 152.228.162.19
-- name: DE 💥Config_jo-81
+- name: TR 💥Config_jo-68
+  type: vless
+  server: 78.135.77.228
+  port: 18306
+  uuid: 2644fa0b-14c1-433d-bf2b-fbf2fae7a4cc
+  udp: true
+  tls: false
+  network: tcp
+  encryption: mlkem768x25519plus.native.0rtt.HQ6DZRzyPiVXza0nTzKZBNKSWvx-JTVZjp10FqHnaGY
+- name: US 💥Config_jo-69
+  type: vless
+  server: 98.142.251.115
+  port: 443
+  uuid: 2beff321-b4f8-43f9-ad90-a78833749406
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: www.ubuntu.com
+  reality-opts:
+    public-key: ZvC8yC7lAmp7WPwUhcy6LLauM8O-gMmUpBh6kJQO8QA
+    short-id: f7f234377cf6af72
+- name: DE 💥Config_jo-70
+  type: vless
+  server: static1.berluno.ir
+  port: 1155
+  uuid: 2d258d3c-86cb-4d84-be42-6371ef3530d5
+  udp: true
+  tls: true
+  client-fingerprint: edge
+  network: tcp
+  servername: tgju.org
+  reality-opts:
+    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
+    short-id: 6ab3373ea7da156f
+- name: DE 💥Config_jo-72
+  type: vless
+  server: 135.126.88.32
+  port: 443
+  uuid: 2f760737-2ca5-4ad3-8881-8cbf7f285e70
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: lumetri.embercascade.org
+  reality-opts:
+    public-key: GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw
+- name: DE 💥Config_jo-73
+  type: vless
+  server: 135.126.88.33
+  port: 443
+  uuid: 2f760737-2ca5-4ad3-8881-8cbf7f285e70
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: vexora.embercascade.org
+  reality-opts:
+    public-key: GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw
+- name: SE 💥Config_jo-74
+  type: vless
+  server: 191.44.114.193
+  port: 443
+  uuid: 2f760737-2ca5-4ad3-8881-8cbf7f285e70
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: darneth.embercascade.org
+  reality-opts:
+    public-key: GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw
+- name: SE 💥Config_jo-75
+  type: vless
+  server: 191.44.114.202
+  port: 443
+  uuid: 2f760737-2ca5-4ad3-8881-8cbf7f285e70
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: calysta.embercascade.org
+  reality-opts:
+    public-key: GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw
+- name: NL 💥Config_jo-77
+  type: vless
+  server: 2.27.61.208
+  port: 443
+  uuid: 2f760737-2ca5-4ad3-8881-8cbf7f285e70
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: tundrela.embercascade.org
+  reality-opts:
+    public-key: GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw
+- name: DE 💥Config_jo-78
   type: vless
   server: 31.76.27.151
   port: 12591
@@ -750,49 +813,7 @@ proxies:
   flow: xtls-rprx-vision
   network: tcp
   encryption: mlkem768x25519plus.native.0rtt.EUvJ5VppN88icAAhHJAIPLazNVrVx0powkXDaJujbzg
-- name: FR 💥Config_jo-82
-  type: vless
-  server: vh-pan-1.kingmna.com
-  port: 31001
-  uuid: 34ac0913-9eff-4e49-bcf8-9ba6276419e8
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: aws.amazon.com
-  reality-opts:
-    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
-    short-id: b6195160d1118229
-- name: GB 💥Config_jo-83
-  type: vless
-  server: vh-pan-2.kingmna.com
-  port: 31002
-  uuid: 34ac0913-9eff-4e49-bcf8-9ba6276419e8
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: aws.amazon.com
-  reality-opts:
-    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
-    short-id: b6195160d1118229
-- name: SE 💥Config_jo-84
-  type: vless
-  server: 13.63.224.148
-  port: 443
-  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: aws20-a6b4.ir-learn.com
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
-    headers:
-      Host: aws20-a6b4.ir-learn.com
-  alpn:
-  - http/1.1
-- name: SE 💥Config_jo-85
+- name: SE 💥Config_jo-79
   type: vless
   server: aws20-a6b4.ir-learn.com
   port: 443
@@ -808,23 +829,7 @@ proxies:
       Host: aws20-a6b4.ir-learn.com
   alpn:
   - http/1.1
-- name: FASTLY 💥Config_jo-86
-  type: vless
-  server: 146.75.57.111
-  port: 443
-  uuid: 3ceb6b43-ea1b-49bf-9e1e-4435e778db05
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  network: ws
-  servername: default.ssl.fastly.net
-  ws-opts:
-    path: /
-    headers:
-      Host: kingkingprofosor123.global.ssl.fastly.net
-  alpn:
-  - http/1.1
-- name: IE 💥Config_jo-88
+- name: IE 💥Config_jo-81
   type: vless
   server: 63.33.112.153
   port: 443
@@ -840,7 +845,7 @@ proxies:
       Host: aws95-03d6.ir-learn.com
   alpn:
   - http/1.1
-- name: US 💥Config_jo-89
+- name: US 💥Config_jo-83
   type: vless
   server: dl.bluemusic.us.ci
   port: 443
@@ -855,7 +860,20 @@ proxies:
     headers:
       Host: dl.bluenetdm.dpdns.org
   encryption: mlkem768x25519plus.native.0rtt.MiHKuUT4Ska1aF3te7_gYCuk38O2b6hkJKkxYrKRDhI
-- name: US 💥Config_jo-91
+- name: CLOUDFLARE 💥Config_jo-84
+  type: vless
+  server: hcaptcha.com
+  port: 2096
+  uuid: 459bde75-738a-4941-a405-160f00000004
+  udp: true
+  tls: true
+  network: ws
+  servername: shield-sky-648.shrqysyna-b62.workers.dev
+  ws-opts:
+    path: /eyJqdW5rIjoiYnFJeDV4NlJ3TDEiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==
+    headers:
+      Host: shield-sky-648.shrqysyna-b62.workers.dev
+- name: US 💥Config_jo-86
   type: vless
   server: 15.204.97.216
   port: 23576
@@ -868,7 +886,7 @@ proxies:
   servername: fuck.rkn
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: NL 💥Config_jo-92
+- name: NL 💥Config_jo-87
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -882,7 +900,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: NL 💥Config_jo-93
+- name: NL 💥Config_jo-88
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -896,7 +914,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: FR 💥Config_jo-94
+- name: FR 💥Config_jo-89
   type: vless
   server: 62.210.91.10
   port: 23576
@@ -910,7 +928,45 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: CLOUDFLARE 💥Config_jo-96
+- name: US 💥Config_jo-90
+  type: vless
+  server: 144.31.225.104
+  port: 443
+  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: edge.yoopiyo.ru
+  reality-opts:
+    public-key: OlCNRdxLE7v4FAARZv0-CwXh9U3AsRafGMLhoi71VGs
+    short-id: 4d11b83bb3aef527
+- name: US 💥Config_jo-91
+  type: vless
+  server: 144.31.225.104
+  port: 8443
+  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: edge.yoopiyo.ru
+- name: NL 💥Config_jo-94
+  type: vless
+  server: 162.208.127.102
+  port: 443
+  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: addons.mozilla.org
+  reality-opts:
+    public-key: 7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ
+    short-id: f8f4b284
+- name: CLOUDFLARE 💥Config_jo-95
   type: vless
   server: 104.21.70.21
   port: 443
@@ -924,7 +980,7 @@ proxies:
     path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
     headers:
       Host: jp3.yohototo.top
-- name: IE 💥Config_jo-97
+- name: IE 💥Config_jo-96
   type: vless
   server: aws14-9484.ir-learn.com
   port: 443
@@ -940,7 +996,7 @@ proxies:
       Host: aws14-9484.ir-learn.com
   alpn:
   - http/1.1
-- name: GB 💥Config_jo-98
+- name: GB 💥Config_jo-97
   type: vless
   server: aws4873-91dd.ir-learn.com
   port: 443
@@ -956,22 +1012,21 @@ proxies:
       Host: aws4873-91dd.ir-learn.com
   alpn:
   - http/1.1
-- name: CLOUDFLARE 💥Config_jo-99
+- name: CLOUDFLARE 💥Config_jo-98
   type: vless
-  server: 104.16.180.112
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 66.81.247.6
+  port: 2087
+  uuid: 51162c7a-c289-4a6a-abdb-6629f9b515cf
   udp: true
   tls: true
+  client-fingerprint: chrome
   network: ws
-  servername: xx.jimobenpao.com
+  servername: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
   ws-opts:
     path: /
     headers:
-      Host: xx.jimobenpao.com
-  alpn:
-  - http/1.1
-- name: CLOUDFLARE 💥Config_jo-100
+      Host: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
+- name: CLOUDFLARE 💥Config_jo-99
   type: vless
   server: 104.17.139.125
   port: 443
@@ -986,9 +1041,22 @@ proxies:
       Host: xx.jimobenpao.com
   alpn:
   - http/1.1
-- name: CLOUDFLARE 💥Config_jo-101
+- name: CLOUDFLARE 💥Config_jo-100
   type: vless
   server: 104.17.187.57
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  network: ws
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: CLOUDFLARE 💥Config_jo-101
+  type: vless
+  server: 104.21.83.94
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -1169,21 +1237,7 @@ proxies:
   reality-opts:
     public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
     short-id: d81829213f791f06
-- name: BR 💥Config_jo-113
-  type: vless
-  server: leviko-nl3087.shopingggg.ir
-  port: 8443
-  uuid: 5cddd303-5908-4838-b90f-edc5044ff969
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  network: tcp
-  servername: nl20.zelviroi.org
-  reality-opts:
-    public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
-    short-id: d81829213f791f06
-- name: US 💥Config_jo-114
+- name: US 💥Config_jo-113
   type: vless
   server: 100.62.176.71
   port: 443
@@ -1199,23 +1253,21 @@ proxies:
       Host: aws26-31bb.ir-learn.com
   alpn:
   - http/1.1
-- name: SE 💥Config_jo-115
+- name: FR 💥Config_jo-114
   type: vless
-  server: 13.61.204.146
-  port: 443
-  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
+  server: 201.58.153.66
+  port: 2095
+  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
   udp: true
   tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: aws92-a1f3.ir-learn.com
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
-    headers:
-      Host: aws92-a1f3.ir-learn.com
-  alpn:
-  - http/1.1
-- name: US 💥Config_jo-116
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: igra.njservice.ru
+  reality-opts:
+    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
+    short-id: 4cc13b9ea2272f0e
+- name: US 💥Config_jo-115
   type: vless
   server: 185.121.179.122
   port: 443
@@ -1229,7 +1281,34 @@ proxies:
   reality-opts:
     public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
     short-id: 98753667b2406829
-- name: GB 💥Config_jo-117
+- name: US 💥Config_jo-116
+  type: vless
+  server: 107.158.254.10
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US 💥Config_jo-117
+  type: vless
+  server: 107.158.254.10
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: adfstat.yandex.ru
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: GB 💥Config_jo-118
   type: vless
   server: 142.202.51.112
   port: 52014
@@ -1242,7 +1321,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: CH 💥Config_jo-118
+- name: CH 💥Config_jo-119
   type: vless
   server: 149.50.214.5
   port: 52014
@@ -1255,9 +1334,23 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: UA 💥Config_jo-119
+- name: GB 💥Config_jo-120
   type: vless
-  server: 188.191.111.17
+  server: 149.7.16.228
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US 💥Config_jo-121
+  type: vless
+  server: 169.197.141.87
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1268,33 +1361,104 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: BE 💥Config_jo-120
+- name: GB 💥Config_jo-122
   type: vless
-  server: 82.152.192.78
+  server: 172.99.190.221
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: random
   network: tcp
   servername: cloudflare.com
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: N/A 💥Config_jo-121
+- name: US 💥Config_jo-123
   type: vless
-  server: leviko-gb7178.shopingggg.ir
+  server: 216.152.155.89
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
   servername: cloudflare.com
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: BG 💥Config_jo-122
+- name: NL 💥Config_jo-124
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US 💥Config_jo-125
+  type: vless
+  server: 38.114.121.182
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US 💥Config_jo-126
+  type: vless
+  server: 38.86.135.158
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: adfstat.yandex.ru
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US 💥Config_jo-127
+  type: vless
+  server: 38.91.100.222
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: GB 💥Config_jo-128
+  type: vless
+  server: 82.153.62.134
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: BG 💥Config_jo-129
   type: vless
   server: 195.123.226.21
   port: 443
@@ -1307,7 +1471,23 @@ proxies:
   reality-opts:
     public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
     short-id: 77bb0d07bddbc832
-- name: LV 💥Config_jo-123
+- name: DE 💥Config_jo-130
+  type: vless
+  server: 63.184.201.29
+  port: 443
+  uuid: 7044c50d-2ff7-4f42-9351-1f7f99aaa886
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  servername: aws37-7f78.ir-learn.com
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=93bwal29a9dj081wvyj2xozv67e61f35l7cnelgx38veetbizrlzowwy069i4xbg
+    headers:
+      Host: aws37-7f78.ir-learn.com
+  alpn:
+  - http/1.1
+- name: LV 💥Config_jo-131
   type: vless
   server: 31.57.107.198
   port: 443
@@ -1321,39 +1501,7 @@ proxies:
   reality-opts:
     public-key: DmL9YlIMXws5PRuDhVsg383cgWfSBG9hfFOdmUQV-Tg
     short-id: fda41b769ee9
-- name: IE 💥Config_jo-124
-  type: vless
-  server: apig.arxcloud-host2.ir
-  port: 5687
-  uuid: 70a25a17-5aa4-486d-8f67-a3dec1e386eb
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: deepl.com
-  reality-opts:
-    public-key: 3Rq9hShQqueXFL-WkIBIFlC6UKJGirCAJ6qgFJPIqEM
-    short-id: e2952ca2e42f4e8e
-  alpn:
-  - h2
-  - http/1.1
-- name: US 💥Config_jo-125
-  type: vless
-  server: apiu.arxcloud-host2.ir
-  port: 5687
-  uuid: 70a25a17-5aa4-486d-8f67-a3dec1e386eb
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: deepl.com
-  reality-opts:
-    public-key: 3Rq9hShQqueXFL-WkIBIFlC6UKJGirCAJ6qgFJPIqEM
-    short-id: e2952ca2e42f4e8e
-  alpn:
-  - h2
-  - http/1.1
-- name: DE 💥Config_jo-126
+- name: DE 💥Config_jo-132
   type: vless
   server: leviko-de2771.shopingggg.ir
   port: 443
@@ -1369,7 +1517,7 @@ proxies:
       Host: aws28-0cb6.ir-learn.com
   alpn:
   - http/1.1
-- name: CLOUDFLARE 💥Config_jo-127
+- name: CLOUDFLARE 💥Config_jo-134
   type: vless
   server: 188.114.97.3
   port: 443
@@ -1382,17 +1530,49 @@ proxies:
     path: /fp=chrome
     headers:
       Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
-- name: N/A 💥Config_jo-128
+- name: DE 💥Config_jo-136
   type: vless
-  server: yjs5pg9hf929.dop16.com
-  port: 443
-  uuid: 74930c97-95d3-49f3-bec4-95537d57b44d
+  server: 43.165.5.26
+  port: 8443
+  uuid: 745ea82b-6b0b-4e43-9647-1e395cfe7b52
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: chrome
   network: tcp
-  servername: yjs5pg9hf929.dop16.com
-- name: CLOUDFLARE 💥Config_jo-129
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA
+    short-id: 3a6b5256
+- name: RU 💥Config_jo-137
+  type: vless
+  server: 45.8.146.172
+  port: 443
+  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: www.logitech.com
+  reality-opts:
+    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
+    short-id: f78bf48629ccc913
+- name: CLOUDFLARE 💥Config_jo-138
+  type: vless
+  server: 141.193.213.20
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  servername: specialforces.asia
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: specialforces.asia
+- name: CLOUDFLARE 💥Config_jo-139
   type: vless
   server: 141.193.213.21
   port: 2096
@@ -1408,7 +1588,7 @@ proxies:
       Host: specialforces.asia
   alpn:
   - h2
-- name: US 💥Config_jo-131
+- name: US 💥Config_jo-141
   type: vless
   server: dl.bluemusic.us.ci
   port: 443
@@ -1427,22 +1607,21 @@ proxies:
   - http/1.1
   - h2
   - h3
-- name: FASTLY 💥Config_jo-133
+- name: DE 💥Config_jo-143
   type: vless
-  server: 199.232.237.79
+  server: de2.lalibobi.online
   port: 443
-  uuid: 785f86f0-0de3-44cb-abc9-0450947214fe
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
   udp: true
   tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: play.google.com
-  ws-opts:
-    path: /
-    headers:
-      Host: Spectrally-timablesn-ibis-kepler.global.ssl.fastly.net
-  encryption: mlkem768x25519plus.native.0rtt.Zb6-NCLm820-hYQhDpS15UQ6ofGGJ5BnQ7cxc3c4Pg8
-- name: CA 💥Config_jo-134
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: rheinmode.rtxownerez.com
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+- name: CA 💥Config_jo-144
   type: vless
   server: 15.175.80.35
   port: 443
@@ -1458,7 +1637,7 @@ proxies:
       Host: aws75-bc96.ir-learn.com
   alpn:
   - http/1.1
-- name: DE 💥Config_jo-135
+- name: DE 💥Config_jo-145
   type: vless
   server: 109.176.202.7
   port: 443
@@ -1466,32 +1645,13 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: tcp
   servername: id-nl-01.mintrocket.org
   reality-opts:
     public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
     short-id: fee1f986a72444db
-- name: US 💥Config_jo-137
-  type: vless
-  server: dl.bluemusic.us.ci
-  port: 443
-  uuid: 7f63f25e-ebda-4768-815d-53316d8fba5e
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: dl.bluenetdm.dpdns.org
-  ws-opts:
-    path: /interviews/472306-iran-phone-registry-fee-adjustment/
-    headers:
-      Host: dl.bluenetdm.dpdns.org
-  encryption: mlkem768x25519plus.native.0rtt.MiHKuUT4Ska1aF3te7_gYCuk38O2b6hkJKkxYrKRDhI
-  alpn:
-  - http/1.1
-  - h2
-  - h3
-- name: GB 💥Config_jo-139
+- name: GB 💥Config_jo-147
   type: vless
   server: 18.171.108.153
   port: 443
@@ -1507,7 +1667,7 @@ proxies:
       Host: aws13-e282.ir-learn.com
   alpn:
   - http/1.1
-- name: SE 💥Config_jo-140
+- name: SE 💥Config_jo-148
   type: vless
   server: aws29-7363.ir-learn.com
   port: 443
@@ -1523,33 +1683,49 @@ proxies:
       Host: aws29-7363.ir-learn.com
   alpn:
   - http/1.1
-- name: IR 💥Config_jo-141
+- name: RU 💥Config_jo-150
   type: vless
-  server: tv.samesung.tr
-  port: 47363
-  uuid: 864a4717-7248-4c53-ace9-0cb3adeede36
+  server: 176.108.250.31
+  port: 443
+  uuid: 8639c538-cc6c-4acd-8bbe-0ba1cdbcd258
   udp: true
   tls: true
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
-  servername: aparat.com
+  servername: 176.108.250.31
   reality-opts:
-    public-key: 6ePW9v314ZSQEB_NiMQIUYye1u7A9UIV3vjeDt8exBM
-    short-id: 40836d8b077e4865
-- name: IR 💥Config_jo-142
+    public-key: 1Isof-hWi0MmqjIFa9_K-en3E-jH22vQcAFz9b6WoQc
+    short-id: 61ec7701943fad57
+- name: US 💥Config_jo-153
   type: vless
-  server: tv2.samesung.tr
-  port: 2482
-  uuid: 864a4717-7248-4c53-ace9-0cb3adeede36
+  server: 144.225.240.88
+  port: 443
+  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
   udp: true
   tls: true
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
-  servername: aparat.com
+  servername: usa.bunakov.site
   reality-opts:
-    public-key: mdYq5I79AzVGLyAm4Nt0oHQIB70mHri_ooGbSDFa0yI
-    short-id: 64cc8a0c49577930
-- name: IE 💥Config_jo-144
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
+- name: US 💥Config_jo-154
+  type: vless
+  server: 192.177.26.130
+  port: 443
+  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: fin.linkroute.ru
+  reality-opts:
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
+- name: IE 💥Config_jo-155
   type: vless
   server: aws23-5f99.ir-learn.com
   port: 443
@@ -1565,7 +1741,21 @@ proxies:
       Host: aws23-5f99.ir-learn.com
   alpn:
   - http/1.1
-- name: NL 💥Config_jo-145
+- name: DE 💥Config_jo-156
+  type: vless
+  server: 62.144.51.114
+  port: 443
+  uuid: 8f1b3638-1be6-44e7-9f8a-2788ec386ff2
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: www.hetzner.com
+  reality-opts:
+    public-key: NG00hb2Ld0QT8VuLMIG-JYpE0KFylM4wnBHtomh2vXk
+    short-id: fcc47a02030a5e99
+- name: NL 💥Config_jo-157
   type: vless
   server: 66.248.205.34
   port: 443
@@ -1578,35 +1768,7 @@ proxies:
   reality-opts:
     public-key: ubwwgSSyLXMbD4Qq9EVDcekBJTa4FjqNWEaBbZ4M23o
     short-id: bd35a069790bc427
-- name: AL 💥Config_jo-146
-  type: vless
-  server: 144.31.129.48
-  port: 443
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
-  servername: fi1.s812331.shop
-  reality-opts:
-    public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
-    short-id: e5853a24e1dcb789
-- name: AL 💥Config_jo-147
-  type: vless
-  server: leviko-al7241.shopingggg.ir
-  port: 443
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  network: tcp
-  servername: fi1.s812331.shop
-  reality-opts:
-    public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
-    short-id: e5853a24e1dcb789
-- name: CLOUDFLARE 💥Config_jo-148
+- name: CLOUDFLARE 💥Config_jo-159
   type: vless
   server: 104.17.145.43
   port: 8443
@@ -1620,20 +1782,7 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: uk.safebridge.ir
-- name: IR 💥Config_jo-149
-  type: vless
-  server: sh.pasmazy1.ir
-  port: 5969
-  uuid: 9a758f20-c54e-4c59-af29-a870cc2b9e3f
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  network: tcp
-  servername: www.samsung.com
-  reality-opts:
-    public-key: 67EexY3lSvsuGTHqL_8lI9qXkCcUyxgUztZAe9CselQ
-    short-id: 13c69cd369dd6002
-- name: IE 💥Config_jo-151
+- name: IE 💥Config_jo-162
   type: vless
   server: 52.210.159.34
   port: 443
@@ -1649,7 +1798,7 @@ proxies:
       Host: aws77-6ead.ir-learn.com
   alpn:
   - http/1.1
-- name: NL 💥Config_jo-152
+- name: NL 💥Config_jo-163
   type: vless
   server: 48.102.167.68
   port: 443
@@ -1662,7 +1811,34 @@ proxies:
   reality-opts:
     public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
     short-id: b79e34c67850ba15
-- name: DE 💥Config_jo-153
+- name: DE 💥Config_jo-164
+  type: vless
+  server: bugfreenet.outlineishere.cv
+  port: 8080
+  uuid: a152c293-96cd-403a-af32-ff9a2d6d0340
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: tcp
+  servername: www.sony.sk
+  reality-opts:
+    public-key: H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08
+    short-id: 933ce0
+  encryption: mlkem768x25519plus.native.0rtt.Swectew2S69NRStW9jFzZtiZUIogbr8FpmAVLFkKa1Q
+- name: DE 💥Config_jo-165
+  type: vless
+  server: 3.69.57.134
+  port: 443
+  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
+  udp: true
+  tls: true
+  network: ws
+  servername: aws100-e525.ir-learn.com
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
+    headers:
+      Host: aws100-e525.ir-learn.com
+- name: DE 💥Config_jo-166
   type: vless
   server: 179.254.166.8
   port: 443
@@ -1674,7 +1850,19 @@ proxies:
   servername: rankbackoff.cleanfoodshop.org
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: IE 💥Config_jo-154
+- name: RU 💥Config_jo-167
+  type: vless
+  server: 138.16.185.27
+  port: 443
+  uuid: b107fb05-7549-5480-9943-c5b29a2ba4a5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: ya.ru
+  reality-opts:
+    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+- name: IE 💥Config_jo-168
   type: vless
   server: 40.180.36.153
   port: 443
@@ -1689,24 +1877,9 @@ proxies:
       Host: aws32-6220.ir-learn.com
   alpn:
   - http/1.1
-- name: IE 💥Config_jo-155
+- name: IE 💥Config_jo-169
   type: vless
   server: aws32-6220.ir-learn.com
-  port: 443
-  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
-  udp: true
-  tls: true
-  network: ws
-  servername: aws32-6220.ir-learn.com
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
-    headers:
-      Host: aws32-6220.ir-learn.com
-  alpn:
-  - http/1.1
-- name: IE 💥Config_jo-156
-  type: vless
-  server: leviko-ie5075.shopingggg.ir
   port: 443
   uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
   udp: true
@@ -1720,7 +1893,63 @@ proxies:
       Host: aws32-6220.ir-learn.com
   alpn:
   - http/1.1
-- name: US 💥Config_jo-157
+- name: FR 💥Config_jo-171
+  type: vless
+  server: 78.17.208.117
+  port: 443
+  uuid: b3c836d3-f77a-4157-9cc7-4712117d0a19
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: node10.brutalvpn.site
+  reality-opts:
+    public-key: 34zV7sMocwLUsol5iEAaNGXv2zwi9rNOiPcIMAAZx08
+    short-id: b39a5a4ac413d9c0
+- name: RU 💥Config_jo-172
+  type: vless
+  server: 193.233.249.155
+  port: 443
+  uuid: b6728c51-d783-4d25-9590-435bd6c50e1d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: ru5-selfsni-node.nekopass.ru
+  reality-opts:
+    public-key: WffXZ6ChfnJCCb3oL-dR8cZumdU8fl9MHBD5jspK00g
+    short-id: 157d7339554b3988
+- name: RU 💥Config_jo-173
+  type: vless
+  server: 45.91.52.139
+  port: 443
+  uuid: b6728c51-d783-4d25-9590-435bd6c50e1d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: ru1-selfsni-node.nekopass.ru
+  reality-opts:
+    public-key: WffXZ6ChfnJCCb3oL-dR8cZumdU8fl9MHBD5jspK00g
+    short-id: 157d7339554b3988
+- name: RU 💥Config_jo-174
+  type: vless
+  server: 45.91.52.57
+  port: 443
+  uuid: b6728c51-d783-4d25-9590-435bd6c50e1d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: ru2-selfsni-node.nekopass.ru
+  reality-opts:
+    public-key: WffXZ6ChfnJCCb3oL-dR8cZumdU8fl9MHBD5jspK00g
+    short-id: 83cb
+- name: US 💥Config_jo-175
   type: vless
   server: 104.164.82.74
   port: 443
@@ -1733,7 +1962,7 @@ proxies:
   servername: mother-earth.fyi
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: DE 💥Config_jo-158
+- name: DE 💥Config_jo-176
   type: vless
   server: 163.245.42.56
   port: 443
@@ -1745,7 +1974,7 @@ proxies:
   servername: mother-earth.fyi
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: FR 💥Config_jo-159
+- name: FR 💥Config_jo-177
   type: vless
   server: 51.255.37.164
   port: 443
@@ -1757,7 +1986,7 @@ proxies:
   servername: mother-earth.fyi
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: DE 💥Config_jo-160
+- name: DE 💥Config_jo-178
   type: vless
   server: 9.247.23.209
   port: 443
@@ -1769,7 +1998,7 @@ proxies:
   servername: mother-earth.fyi
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: CLOUDFLARE 💥Config_jo-165
+- name: CLOUDFLARE 💥Config_jo-182
   type: vless
   server: 188.114.97.6
   port: 2083
@@ -1782,34 +2011,20 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: CLOUDFLARE 💥Config_jo-166
+- name: CLOUDFLARE 💥Config_jo-183
   type: vless
   server: 188.114.99.137
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
-  client-fingerprint: qq
   network: ws
   servername: site.check-looks.space
   ws-opts:
     path: /
     headers:
       Host: site.check-looks.space
-- name: DE 💥Config_jo-167
-  type: vless
-  server: 83.243.86.209
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: durov.sky-vault.top
-  reality-opts:
-    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
-    short-id: 3cbc3d737fb9c4af
-- name: DE 💥Config_jo-168
+- name: DE 💥Config_jo-184
   type: vless
   server: 83.243.86.215
   port: 8443
@@ -1822,7 +2037,7 @@ proxies:
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
-- name: DE 💥Config_jo-169
+- name: DE 💥Config_jo-185
   type: vless
   server: 31.70.206.203
   port: 443
@@ -1836,7 +2051,7 @@ proxies:
   reality-opts:
     public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
     short-id: c44bcdb731f12c41
-- name: DE 💥Config_jo-170
+- name: DE 💥Config_jo-186
   type: vless
   server: connect.vexvpn.dynv6.net
   port: 443
@@ -1848,45 +2063,7 @@ proxies:
   reality-opts:
     public-key: xGIjhzZ-t-Jat1UobCUXsttv27RClKQoFXSgTn-GoSk
     short-id: 3ff00334
-- name: FASTLY 💥Config_jo-171
-  type: vless
-  server: 146.75.59.186
-  port: 443
-  uuid: cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad
-  udp: true
-  tls: true
-  network: ws
-  servername: cdn.akamai.steamstatic.com
-  ws-opts:
-    path: /
-    headers:
-      Host: copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.
-- name: SK 💥Config_jo-172
-  type: vless
-  server: 196.245.153.104
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  network: tcp
-  servername: 5d0319t.nl7.h1clayd.click
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- name: DE 💥Config_jo-173
-  type: vless
-  server: static1.berluno.ir
-  port: 1155
-  uuid: d6f39fbd-5815-4632-a406-f8240e57996f
-  udp: true
-  tls: true
-  client-fingerprint: edge
-  network: tcp
-  servername: tgju.org
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-- name: DE 💥Config_jo-175
+- name: DE 💥Config_jo-189
   type: vless
   server: 91.98.98.152
   port: 443
@@ -1894,13 +2071,12 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
   network: tcp
   servername: www.asus.com
   reality-opts:
     public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
     short-id: 158e0d07275f5969
-- name: FR 💥Config_jo-176
+- name: FR 💥Config_jo-190
   type: vless
   server: 13.39.207.220
   port: 22223
@@ -1908,15 +2084,7 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: FR 💥Config_jo-177
-  type: vless
-  server: 15.236.173.211
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  tls: false
-  network: tcp
-- name: FR 💥Config_jo-178
+- name: FR 💥Config_jo-191
   type: vless
   server: 15.236.173.211
   port: 22223
@@ -1924,31 +2092,7 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: FR 💥Config_jo-179
-  type: vless
-  server: 15.236.173.211
-  port: 22224
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  tls: false
-  network: tcp
-- name: GB 💥Config_jo-180
-  type: vless
-  server: 35.179.196.55
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  tls: false
-  network: tcp
-- name: GB 💥Config_jo-181
-  type: vless
-  server: 51.200.45.31
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  tls: false
-  network: tcp
-- name: GB 💥Config_jo-182
+- name: GB 💥Config_jo-192
   type: vless
   server: 51.200.45.31
   port: 22223
@@ -1956,7 +2100,7 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: FR 💥Config_jo-183
+- name: FR 💥Config_jo-193
   type: vless
   server: aws51-d795.ir-learn.com
   port: 443
@@ -1972,7 +2116,35 @@ proxies:
       Host: aws51-d795.ir-learn.com
   alpn:
   - http/1.1
-- name: DE 💥Config_jo-184
+- name: RU 💥Config_jo-194
+  type: vless
+  server: 94.159.117.207
+  port: 443
+  uuid: e5026f6b-8e51-0061-b1ca-686110bac2b8
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: play1.snailwar.ru
+  reality-opts:
+    public-key: 4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc
+    short-id: e7c41a90
+- name: RU 💥Config_jo-195
+  type: vless
+  server: 155.212.145.44
+  port: 443
+  uuid: e5026f6b-8e51-0094-b1ca-686110bac2b8
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: play2.snailwar.ru
+  reality-opts:
+    public-key: 4SRhL2kxxEazb36ZYHTjphunz5_94JKrl5GmByFaJEc
+    short-id: e7c41a90
+- name: DE 💥Config_jo-196
   type: vless
   server: 31.172.71.141
   port: 443
@@ -1980,25 +2152,13 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: chrome
   network: tcp
   servername: anytype.io
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
-- name: IR 💥Config_jo-185
-  type: vless
-  server: dl.tak3.uploadeliasiran03.ir
-  port: 8443
-  uuid: ec136b59-6127-4fb6-a222-dccf1ad0900a
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: play.google.com
-  reality-opts:
-    public-key: 9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ
-    short-id: 39b301abbc615e74
-- name: CLOUDFLARE 💥Config_jo-186
+- name: CLOUDFLARE 💥Config_jo-198
   type: vless
   server: 23.227.38.74
   port: 2083
@@ -2012,37 +2172,7 @@ proxies:
     path: /
     headers:
       Host: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv
-- name: US 💥Config_jo-187
-  type: vless
-  server: apiu.arxcloud-host2.ir
-  port: 5687
-  uuid: fb90e58f-ef02-40aa-b5ec-8faab2333ffb
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: deepl.com
-  reality-opts:
-    public-key: 3Rq9hShQqueXFL-WkIBIFlC6UKJGirCAJ6qgFJPIqEM
-    short-id: e2952ca2e42f4e8e
-  alpn:
-  - h2
-  - http/1.1
-- name: DE 💥Config_jo-189
-  type: vless
-  server: 157.90.163.56
-  port: 443
-  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: nam.node-37.ir
-  ws-opts:
-    path: /
-    headers:
-      Host: nam.node-37.ir
-- name: DE 💥Config_jo-190
+- name: DE 💥Config_jo-199
   type: vless
   server: bugfreenet.outlineishere.cv
   port: 8080
@@ -2056,7 +2186,7 @@ proxies:
     public-key: H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08
     short-id: 61ce9e5d62
   encryption: mlkem768x25519plus.native.0rtt.Swectew2S69NRStW9jFzZtiZUIogbr8FpmAVLFkKa1Q
-- name: US 💥Config_jo-191
+- name: US 💥Config_jo-200
   type: vmess
   server: 129.146.77.248
   port: 39495
@@ -2070,7 +2200,7 @@ proxies:
     path: /cctv13.m3u8
     headers:
       Host: 129.146.77.248
-- name: US 💥Config_jo-192
+- name: US 💥Config_jo-201
   type: vmess
   server: 67.220.95.3
   port: 18000
@@ -2080,9 +2210,19 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: SK 💥Config_jo-193
+- name: DE 💥Config_jo-202
   type: vmess
-  server: 217.79.119.67
+  server: vip.zetru.nl
+  port: 8080
+  uuid: 12987712-d3ff-45ec-add7-8dca1bb0da6a
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: GB 💥Config_jo-203
+  type: vmess
+  server: 82.153.62.171
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2091,20 +2231,9 @@ proxies:
   network: tcp
   udp: true
   servername: xmfhlpy.com
-- name: AT 💥Config_jo-194
+- name: US 💥Config_jo-204
   type: vmess
-  server: leviko-at9219.shopingggg.ir
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: US 💥Config_jo-195
-  type: vmess
-  server: 157.254.25.8
+  server: 216.106.178.242
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2113,9 +2242,9 @@ proxies:
   network: tcp
   udp: true
   servername: xmfhlpy.com
-- name: US 💥Config_jo-196
+- name: US 💥Config_jo-205
   type: vmess
-  server: 162.251.60.11
+  server: 38.114.121.145
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2124,9 +2253,39 @@ proxies:
   network: tcp
   udp: true
   servername: xmfhlpy.com
-- name: US 💥Config_jo-197
+- name: IR 💥Config_jo-206
   type: vmess
-  server: 38.64.138.173
+  server: 178.239.157.4
+  port: 19946
+  uuid: c709949e-3e8e-45e8-8f21-b69579c22a63
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: DE 💥Config_jo-207
+  type: vmess
+  server: 151.242.31.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+- name: DE 💥Config_jo-208
+  type: vmess
+  server: 178.105.180.142
+  port: 4443
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: CA 💥Config_jo-209
+  type: vmess
+  server: 178.93.212.170
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2135,7 +2294,33 @@ proxies:
   network: tcp
   udp: true
   servername: xmfhlpy.com
-- name: CLOUDFLARE 💥Config_jo-198
+- name: US 💥Config_jo-210
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+  servername: community.fastly.steamstatic.com
+- name: CLOUDFLARE 💥Config_jo-211
+  type: vmess
+  server: 104.21.15.251
+  port: 443
+  uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970
+  alterId: 0
+  cipher: tls
+  tls: true
+  network: ws
+  udp: true
+  ws-opts:
+    path: /truth
+    headers:
+      Host: www.windowssearchtools.com
+  servername: www.windowssearchtools.com
+- name: CLOUDFLARE 💥Config_jo-212
   type: vmess
   server: 104.21.3.99
   port: 443
@@ -2150,7 +2335,7 @@ proxies:
     headers:
       Host: www.windowsmsidownloads.com
   servername: www.windowsmsidownloads.com
-- name: JP 💥Config_jo-199
+- name: JP 💥Config_jo-213
   type: vmess
   server: 126.25.69.241
   port: 2082
@@ -2165,28 +2350,21 @@ proxies:
     headers:
       Host: www.bing.com
   servername: www.bing.com
-- name: US 💥Config_jo-200
+- name: US 💥Config_jo-214
   type: vmess
-  server: 162.251.61.46
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+  server: 140.99.49.6
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  alterId: 64
   cipher: auto
   tls: true
-  network: tcp
+  network: ws
   udp: true
-  servername: xmfhlpy.com
-- name: IR 💥Config_jo-201
-  type: vmess
-  server: 178.239.157.4
-  port: 19946
-  uuid: c709949e-3e8e-45e8-8f21-b69579c22a63
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: CLOUDFLARE 💥Config_jo-202
+  ws-opts:
+    path: /path/1689500157855
+    headers:
+      Host: 140.99.49.6
+- name: CLOUDFLARE 💥Config_jo-215
   type: vmess
   server: 188.114.99.137
   port: 80
@@ -2201,7 +2379,18 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   servername: vmess.lbw666.dpdns.org
-- name: CA 💥Config_jo-203
+- name: US 💥Config_jo-216
+  type: vmess
+  server: 23.157.40.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
+- name: CA 💥Config_jo-217
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -2211,7 +2400,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: US 💥Config_jo-204
+- name: US 💥Config_jo-218
   type: vmess
   server: 38.110.1.246
   port: 18000
@@ -2221,114 +2410,125 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: FR 💥Config_jo-205
+- name: US 💥Config_jo-219
   type: vmess
-  server: nnfr.sublinkplas.ir
-  port: 37703
-  uuid: 237f6c4e-3884-4d7b-9036-12bf70a5adcf
+  server: 216.106.176.109
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  tls: false
+  tls: true
   network: tcp
   udp: true
+  servername: xmfhlpy.com
+- name: US 💥Config_jo-220
+  type: vmess
+  server: 66.185.30.186
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: ✅ Selector
   type: select
   proxies:
   - 💥 Best Ping 🚀
   - DIRECT
-  - DE 💥Config_jo-01
+  - NL 💥Config_jo-01
   - FR 💥Config_jo-02
   - DE 💥Config_jo-03
   - DE 💥Config_jo-04
-  - DE 💥Config_jo-05
-  - DE 💥Config_jo-06
-  - DE 💥Config_jo-07
+  - IE 💥Config_jo-05
+  - IE 💥Config_jo-06
+  - IE 💥Config_jo-07
   - IE 💥Config_jo-08
-  - IE 💥Config_jo-09
-  - IE 💥Config_jo-10
-  - IR 💥Config_jo-11
+  - CA 💥Config_jo-09
+  - DE 💥Config_jo-10
+  - NL 💥Config_jo-11
   - IR 💥Config_jo-12
   - IR 💥Config_jo-13
-  - NL 💥Config_jo-14
-  - AT 💥Config_jo-15
-  - DE 💥Config_jo-16
-  - NL 💥Config_jo-17
-  - NL 💥Config_jo-18
-  - IR 💥Config_jo-19
-  - IR 💥Config_jo-20
-  - IR 💥Config_jo-21
-  - IE 💥Config_jo-22
-  - US 💥Config_jo-23
-  - GB 💥Config_jo-24
+  - IR 💥Config_jo-14
+  - IE 💥Config_jo-15
+  - US 💥Config_jo-16
+  - GB 💥Config_jo-17
+  - GB 💥Config_jo-18
+  - GB 💥Config_jo-19
+  - GB 💥Config_jo-20
+  - GB 💥Config_jo-21
+  - GB 💥Config_jo-22
+  - GB 💥Config_jo-23
+  - LV 💥Config_jo-24
   - GB 💥Config_jo-25
   - GB 💥Config_jo-26
   - GB 💥Config_jo-27
-  - GB 💥Config_jo-28
-  - LV 💥Config_jo-29
-  - GB 💥Config_jo-30
-  - GB 💥Config_jo-31
+  - FR 💥Config_jo-28
+  - JP 💥Config_jo-29
+  - JP 💥Config_jo-30
+  - PL 💥Config_jo-31
   - GB 💥Config_jo-32
-  - FR 💥Config_jo-33
-  - GB 💥Config_jo-34
-  - PL 💥Config_jo-35
-  - BR 💥Config_jo-36
-  - CH 💥Config_jo-37
-  - CH 💥Config_jo-38
-  - US 💥Config_jo-39
+  - CH 💥Config_jo-33
+  - CH 💥Config_jo-34
+  - US 💥Config_jo-35
+  - FR 💥Config_jo-36
+  - FR 💥Config_jo-37
+  - GB 💥Config_jo-38
+  - GB 💥Config_jo-39
   - US 💥Config_jo-40
   - FR 💥Config_jo-41
-  - FR 💥Config_jo-42
-  - US 💥Config_jo-43
-  - GB 💥Config_jo-44
-  - CH 💥Config_jo-45
-  - GB 💥Config_jo-46
-  - GB 💥Config_jo-47
-  - GB 💥Config_jo-48
-  - GB 💥Config_jo-49
+  - US 💥Config_jo-42
+  - CH 💥Config_jo-43
+  - CH 💥Config_jo-44
+  - IL 💥Config_jo-45
+  - CH 💥Config_jo-46
+  - US 💥Config_jo-47
+  - FR 💥Config_jo-48
+  - US 💥Config_jo-49
   - US 💥Config_jo-50
-  - CH 💥Config_jo-51
-  - CH 💥Config_jo-52
-  - CH 💥Config_jo-53
-  - GB 💥Config_jo-54
-  - US 💥Config_jo-55
-  - FR 💥Config_jo-56
-  - US 💥Config_jo-57
-  - US 💥Config_jo-58
-  - US 💥Config_jo-59
-  - US 💥Config_jo-60
-  - US 💥Config_jo-61
-  - CH 💥Config_jo-62
-  - CH 💥Config_jo-63
-  - IL 💥Config_jo-64
-  - ID 💥Config_jo-65
-  - CZ 💥Config_jo-66
-  - IR 💥Config_jo-67
-  - DE 💥Config_jo-68
-  - CLOUDFLARE 💥Config_jo-69
-  - TR 💥Config_jo-70
-  - PL 💥Config_jo-71
-  - CA 💥Config_jo-72
-  - CA 💥Config_jo-73
-  - US 💥Config_jo-74
-  - IR 💥Config_jo-75
-  - RU 💥Config_jo-76
-  - FR 💥Config_jo-77
-  - DE 💥Config_jo-81
-  - FR 💥Config_jo-82
-  - GB 💥Config_jo-83
-  - SE 💥Config_jo-84
-  - SE 💥Config_jo-85
-  - FASTLY 💥Config_jo-86
-  - IE 💥Config_jo-88
-  - US 💥Config_jo-89
+  - DE 💥Config_jo-51
+  - CZ 💥Config_jo-52
+  - IR 💥Config_jo-53
+  - RU 💥Config_jo-54
+  - DE 💥Config_jo-55
+  - CLOUDFLARE 💥Config_jo-56
+  - TR 💥Config_jo-57
+  - DE 💥Config_jo-58
+  - NL 💥Config_jo-59
+  - PL 💥Config_jo-60
+  - CA 💥Config_jo-61
+  - CA 💥Config_jo-62
+  - DE 💥Config_jo-63
+  - DE 💥Config_jo-64
+  - US 💥Config_jo-65
+  - GB 💥Config_jo-66
+  - FR 💥Config_jo-67
+  - TR 💥Config_jo-68
+  - US 💥Config_jo-69
+  - DE 💥Config_jo-70
+  - DE 💥Config_jo-72
+  - DE 💥Config_jo-73
+  - SE 💥Config_jo-74
+  - SE 💥Config_jo-75
+  - NL 💥Config_jo-77
+  - DE 💥Config_jo-78
+  - SE 💥Config_jo-79
+  - IE 💥Config_jo-81
+  - US 💥Config_jo-83
+  - CLOUDFLARE 💥Config_jo-84
+  - US 💥Config_jo-86
+  - NL 💥Config_jo-87
+  - NL 💥Config_jo-88
+  - FR 💥Config_jo-89
+  - US 💥Config_jo-90
   - US 💥Config_jo-91
-  - NL 💥Config_jo-92
-  - NL 💥Config_jo-93
-  - FR 💥Config_jo-94
-  - CLOUDFLARE 💥Config_jo-96
-  - IE 💥Config_jo-97
-  - GB 💥Config_jo-98
+  - NL 💥Config_jo-94
+  - CLOUDFLARE 💥Config_jo-95
+  - IE 💥Config_jo-96
+  - GB 💥Config_jo-97
+  - CLOUDFLARE 💥Config_jo-98
   - CLOUDFLARE 💥Config_jo-99
   - CLOUDFLARE 💥Config_jo-100
   - CLOUDFLARE 💥Config_jo-101
@@ -2343,182 +2543,190 @@ proxy-groups:
   - SE 💥Config_jo-110
   - DE 💥Config_jo-111
   - BR 💥Config_jo-112
-  - BR 💥Config_jo-113
-  - US 💥Config_jo-114
-  - SE 💥Config_jo-115
+  - US 💥Config_jo-113
+  - FR 💥Config_jo-114
+  - US 💥Config_jo-115
   - US 💥Config_jo-116
-  - GB 💥Config_jo-117
-  - CH 💥Config_jo-118
-  - UA 💥Config_jo-119
-  - BE 💥Config_jo-120
-  - N/A 💥Config_jo-121
-  - BG 💥Config_jo-122
-  - LV 💥Config_jo-123
-  - IE 💥Config_jo-124
+  - US 💥Config_jo-117
+  - GB 💥Config_jo-118
+  - CH 💥Config_jo-119
+  - GB 💥Config_jo-120
+  - US 💥Config_jo-121
+  - GB 💥Config_jo-122
+  - US 💥Config_jo-123
+  - NL 💥Config_jo-124
   - US 💥Config_jo-125
-  - DE 💥Config_jo-126
-  - CLOUDFLARE 💥Config_jo-127
-  - N/A 💥Config_jo-128
-  - CLOUDFLARE 💥Config_jo-129
-  - US 💥Config_jo-131
-  - FASTLY 💥Config_jo-133
-  - CA 💥Config_jo-134
-  - DE 💥Config_jo-135
-  - US 💥Config_jo-137
-  - GB 💥Config_jo-139
-  - SE 💥Config_jo-140
-  - IR 💥Config_jo-141
-  - IR 💥Config_jo-142
-  - IE 💥Config_jo-144
-  - NL 💥Config_jo-145
-  - AL 💥Config_jo-146
-  - AL 💥Config_jo-147
-  - CLOUDFLARE 💥Config_jo-148
-  - IR 💥Config_jo-149
-  - IE 💥Config_jo-151
-  - NL 💥Config_jo-152
-  - DE 💥Config_jo-153
-  - IE 💥Config_jo-154
+  - US 💥Config_jo-126
+  - US 💥Config_jo-127
+  - GB 💥Config_jo-128
+  - BG 💥Config_jo-129
+  - DE 💥Config_jo-130
+  - LV 💥Config_jo-131
+  - DE 💥Config_jo-132
+  - CLOUDFLARE 💥Config_jo-134
+  - DE 💥Config_jo-136
+  - RU 💥Config_jo-137
+  - CLOUDFLARE 💥Config_jo-138
+  - CLOUDFLARE 💥Config_jo-139
+  - US 💥Config_jo-141
+  - DE 💥Config_jo-143
+  - CA 💥Config_jo-144
+  - DE 💥Config_jo-145
+  - GB 💥Config_jo-147
+  - SE 💥Config_jo-148
+  - RU 💥Config_jo-150
+  - US 💥Config_jo-153
+  - US 💥Config_jo-154
   - IE 💥Config_jo-155
-  - IE 💥Config_jo-156
-  - US 💥Config_jo-157
-  - DE 💥Config_jo-158
-  - FR 💥Config_jo-159
-  - DE 💥Config_jo-160
-  - CLOUDFLARE 💥Config_jo-165
-  - CLOUDFLARE 💥Config_jo-166
-  - DE 💥Config_jo-167
-  - DE 💥Config_jo-168
-  - DE 💥Config_jo-169
-  - DE 💥Config_jo-170
-  - FASTLY 💥Config_jo-171
-  - SK 💥Config_jo-172
-  - DE 💥Config_jo-173
-  - DE 💥Config_jo-175
-  - FR 💥Config_jo-176
+  - DE 💥Config_jo-156
+  - NL 💥Config_jo-157
+  - CLOUDFLARE 💥Config_jo-159
+  - IE 💥Config_jo-162
+  - NL 💥Config_jo-163
+  - DE 💥Config_jo-164
+  - DE 💥Config_jo-165
+  - DE 💥Config_jo-166
+  - RU 💥Config_jo-167
+  - IE 💥Config_jo-168
+  - IE 💥Config_jo-169
+  - FR 💥Config_jo-171
+  - RU 💥Config_jo-172
+  - RU 💥Config_jo-173
+  - RU 💥Config_jo-174
+  - US 💥Config_jo-175
+  - DE 💥Config_jo-176
   - FR 💥Config_jo-177
-  - FR 💥Config_jo-178
-  - FR 💥Config_jo-179
-  - GB 💥Config_jo-180
-  - GB 💥Config_jo-181
-  - GB 💥Config_jo-182
-  - FR 💥Config_jo-183
+  - DE 💥Config_jo-178
+  - CLOUDFLARE 💥Config_jo-182
+  - CLOUDFLARE 💥Config_jo-183
   - DE 💥Config_jo-184
-  - IR 💥Config_jo-185
-  - CLOUDFLARE 💥Config_jo-186
-  - US 💥Config_jo-187
+  - DE 💥Config_jo-185
+  - DE 💥Config_jo-186
   - DE 💥Config_jo-189
-  - DE 💥Config_jo-190
-  - US 💥Config_jo-191
-  - US 💥Config_jo-192
-  - SK 💥Config_jo-193
-  - AT 💥Config_jo-194
-  - US 💥Config_jo-195
-  - US 💥Config_jo-196
-  - US 💥Config_jo-197
+  - FR 💥Config_jo-190
+  - FR 💥Config_jo-191
+  - GB 💥Config_jo-192
+  - FR 💥Config_jo-193
+  - RU 💥Config_jo-194
+  - RU 💥Config_jo-195
+  - DE 💥Config_jo-196
   - CLOUDFLARE 💥Config_jo-198
-  - JP 💥Config_jo-199
+  - DE 💥Config_jo-199
   - US 💥Config_jo-200
-  - IR 💥Config_jo-201
-  - CLOUDFLARE 💥Config_jo-202
-  - CA 💥Config_jo-203
+  - US 💥Config_jo-201
+  - DE 💥Config_jo-202
+  - GB 💥Config_jo-203
   - US 💥Config_jo-204
-  - FR 💥Config_jo-205
+  - US 💥Config_jo-205
+  - IR 💥Config_jo-206
+  - DE 💥Config_jo-207
+  - DE 💥Config_jo-208
+  - CA 💥Config_jo-209
+  - US 💥Config_jo-210
+  - CLOUDFLARE 💥Config_jo-211
+  - CLOUDFLARE 💥Config_jo-212
+  - JP 💥Config_jo-213
+  - US 💥Config_jo-214
+  - CLOUDFLARE 💥Config_jo-215
+  - US 💥Config_jo-216
+  - CA 💥Config_jo-217
+  - US 💥Config_jo-218
+  - US 💥Config_jo-219
+  - US 💥Config_jo-220
 - name: 💥 Best Ping 🚀
   type: url-test
   proxies:
-  - DE 💥Config_jo-01
+  - NL 💥Config_jo-01
   - FR 💥Config_jo-02
   - DE 💥Config_jo-03
   - DE 💥Config_jo-04
-  - DE 💥Config_jo-05
-  - DE 💥Config_jo-06
-  - DE 💥Config_jo-07
+  - IE 💥Config_jo-05
+  - IE 💥Config_jo-06
+  - IE 💥Config_jo-07
   - IE 💥Config_jo-08
-  - IE 💥Config_jo-09
-  - IE 💥Config_jo-10
-  - IR 💥Config_jo-11
+  - CA 💥Config_jo-09
+  - DE 💥Config_jo-10
+  - NL 💥Config_jo-11
   - IR 💥Config_jo-12
   - IR 💥Config_jo-13
-  - NL 💥Config_jo-14
-  - AT 💥Config_jo-15
-  - DE 💥Config_jo-16
-  - NL 💥Config_jo-17
-  - NL 💥Config_jo-18
-  - IR 💥Config_jo-19
-  - IR 💥Config_jo-20
-  - IR 💥Config_jo-21
-  - IE 💥Config_jo-22
-  - US 💥Config_jo-23
-  - GB 💥Config_jo-24
+  - IR 💥Config_jo-14
+  - IE 💥Config_jo-15
+  - US 💥Config_jo-16
+  - GB 💥Config_jo-17
+  - GB 💥Config_jo-18
+  - GB 💥Config_jo-19
+  - GB 💥Config_jo-20
+  - GB 💥Config_jo-21
+  - GB 💥Config_jo-22
+  - GB 💥Config_jo-23
+  - LV 💥Config_jo-24
   - GB 💥Config_jo-25
   - GB 💥Config_jo-26
   - GB 💥Config_jo-27
-  - GB 💥Config_jo-28
-  - LV 💥Config_jo-29
-  - GB 💥Config_jo-30
-  - GB 💥Config_jo-31
+  - FR 💥Config_jo-28
+  - JP 💥Config_jo-29
+  - JP 💥Config_jo-30
+  - PL 💥Config_jo-31
   - GB 💥Config_jo-32
-  - FR 💥Config_jo-33
-  - GB 💥Config_jo-34
-  - PL 💥Config_jo-35
-  - BR 💥Config_jo-36
-  - CH 💥Config_jo-37
-  - CH 💥Config_jo-38
-  - US 💥Config_jo-39
+  - CH 💥Config_jo-33
+  - CH 💥Config_jo-34
+  - US 💥Config_jo-35
+  - FR 💥Config_jo-36
+  - FR 💥Config_jo-37
+  - GB 💥Config_jo-38
+  - GB 💥Config_jo-39
   - US 💥Config_jo-40
   - FR 💥Config_jo-41
-  - FR 💥Config_jo-42
-  - US 💥Config_jo-43
-  - GB 💥Config_jo-44
-  - CH 💥Config_jo-45
-  - GB 💥Config_jo-46
-  - GB 💥Config_jo-47
-  - GB 💥Config_jo-48
-  - GB 💥Config_jo-49
+  - US 💥Config_jo-42
+  - CH 💥Config_jo-43
+  - CH 💥Config_jo-44
+  - IL 💥Config_jo-45
+  - CH 💥Config_jo-46
+  - US 💥Config_jo-47
+  - FR 💥Config_jo-48
+  - US 💥Config_jo-49
   - US 💥Config_jo-50
-  - CH 💥Config_jo-51
-  - CH 💥Config_jo-52
-  - CH 💥Config_jo-53
-  - GB 💥Config_jo-54
-  - US 💥Config_jo-55
-  - FR 💥Config_jo-56
-  - US 💥Config_jo-57
-  - US 💥Config_jo-58
-  - US 💥Config_jo-59
-  - US 💥Config_jo-60
-  - US 💥Config_jo-61
-  - CH 💥Config_jo-62
-  - CH 💥Config_jo-63
-  - IL 💥Config_jo-64
-  - ID 💥Config_jo-65
-  - CZ 💥Config_jo-66
-  - IR 💥Config_jo-67
-  - DE 💥Config_jo-68
-  - CLOUDFLARE 💥Config_jo-69
-  - TR 💥Config_jo-70
-  - PL 💥Config_jo-71
-  - CA 💥Config_jo-72
-  - CA 💥Config_jo-73
-  - US 💥Config_jo-74
-  - IR 💥Config_jo-75
-  - RU 💥Config_jo-76
-  - FR 💥Config_jo-77
-  - DE 💥Config_jo-81
-  - FR 💥Config_jo-82
-  - GB 💥Config_jo-83
-  - SE 💥Config_jo-84
-  - SE 💥Config_jo-85
-  - FASTLY 💥Config_jo-86
-  - IE 💥Config_jo-88
-  - US 💥Config_jo-89
+  - DE 💥Config_jo-51
+  - CZ 💥Config_jo-52
+  - IR 💥Config_jo-53
+  - RU 💥Config_jo-54
+  - DE 💥Config_jo-55
+  - CLOUDFLARE 💥Config_jo-56
+  - TR 💥Config_jo-57
+  - DE 💥Config_jo-58
+  - NL 💥Config_jo-59
+  - PL 💥Config_jo-60
+  - CA 💥Config_jo-61
+  - CA 💥Config_jo-62
+  - DE 💥Config_jo-63
+  - DE 💥Config_jo-64
+  - US 💥Config_jo-65
+  - GB 💥Config_jo-66
+  - FR 💥Config_jo-67
+  - TR 💥Config_jo-68
+  - US 💥Config_jo-69
+  - DE 💥Config_jo-70
+  - DE 💥Config_jo-72
+  - DE 💥Config_jo-73
+  - SE 💥Config_jo-74
+  - SE 💥Config_jo-75
+  - NL 💥Config_jo-77
+  - DE 💥Config_jo-78
+  - SE 💥Config_jo-79
+  - IE 💥Config_jo-81
+  - US 💥Config_jo-83
+  - CLOUDFLARE 💥Config_jo-84
+  - US 💥Config_jo-86
+  - NL 💥Config_jo-87
+  - NL 💥Config_jo-88
+  - FR 💥Config_jo-89
+  - US 💥Config_jo-90
   - US 💥Config_jo-91
-  - NL 💥Config_jo-92
-  - NL 💥Config_jo-93
-  - FR 💥Config_jo-94
-  - CLOUDFLARE 💥Config_jo-96
-  - IE 💥Config_jo-97
-  - GB 💥Config_jo-98
+  - NL 💥Config_jo-94
+  - CLOUDFLARE 💥Config_jo-95
+  - IE 💥Config_jo-96
+  - GB 💥Config_jo-97
+  - CLOUDFLARE 💥Config_jo-98
   - CLOUDFLARE 💥Config_jo-99
   - CLOUDFLARE 💥Config_jo-100
   - CLOUDFLARE 💥Config_jo-101
@@ -2533,87 +2741,96 @@ proxy-groups:
   - SE 💥Config_jo-110
   - DE 💥Config_jo-111
   - BR 💥Config_jo-112
-  - BR 💥Config_jo-113
-  - US 💥Config_jo-114
-  - SE 💥Config_jo-115
+  - US 💥Config_jo-113
+  - FR 💥Config_jo-114
+  - US 💥Config_jo-115
   - US 💥Config_jo-116
-  - GB 💥Config_jo-117
-  - CH 💥Config_jo-118
-  - UA 💥Config_jo-119
-  - BE 💥Config_jo-120
-  - N/A 💥Config_jo-121
-  - BG 💥Config_jo-122
-  - LV 💥Config_jo-123
-  - IE 💥Config_jo-124
+  - US 💥Config_jo-117
+  - GB 💥Config_jo-118
+  - CH 💥Config_jo-119
+  - GB 💥Config_jo-120
+  - US 💥Config_jo-121
+  - GB 💥Config_jo-122
+  - US 💥Config_jo-123
+  - NL 💥Config_jo-124
   - US 💥Config_jo-125
-  - DE 💥Config_jo-126
-  - CLOUDFLARE 💥Config_jo-127
-  - N/A 💥Config_jo-128
-  - CLOUDFLARE 💥Config_jo-129
-  - US 💥Config_jo-131
-  - FASTLY 💥Config_jo-133
-  - CA 💥Config_jo-134
-  - DE 💥Config_jo-135
-  - US 💥Config_jo-137
-  - GB 💥Config_jo-139
-  - SE 💥Config_jo-140
-  - IR 💥Config_jo-141
-  - IR 💥Config_jo-142
-  - IE 💥Config_jo-144
-  - NL 💥Config_jo-145
-  - AL 💥Config_jo-146
-  - AL 💥Config_jo-147
-  - CLOUDFLARE 💥Config_jo-148
-  - IR 💥Config_jo-149
-  - IE 💥Config_jo-151
-  - NL 💥Config_jo-152
-  - DE 💥Config_jo-153
-  - IE 💥Config_jo-154
+  - US 💥Config_jo-126
+  - US 💥Config_jo-127
+  - GB 💥Config_jo-128
+  - BG 💥Config_jo-129
+  - DE 💥Config_jo-130
+  - LV 💥Config_jo-131
+  - DE 💥Config_jo-132
+  - CLOUDFLARE 💥Config_jo-134
+  - DE 💥Config_jo-136
+  - RU 💥Config_jo-137
+  - CLOUDFLARE 💥Config_jo-138
+  - CLOUDFLARE 💥Config_jo-139
+  - US 💥Config_jo-141
+  - DE 💥Config_jo-143
+  - CA 💥Config_jo-144
+  - DE 💥Config_jo-145
+  - GB 💥Config_jo-147
+  - SE 💥Config_jo-148
+  - RU 💥Config_jo-150
+  - US 💥Config_jo-153
+  - US 💥Config_jo-154
   - IE 💥Config_jo-155
-  - IE 💥Config_jo-156
-  - US 💥Config_jo-157
-  - DE 💥Config_jo-158
-  - FR 💥Config_jo-159
-  - DE 💥Config_jo-160
-  - CLOUDFLARE 💥Config_jo-165
-  - CLOUDFLARE 💥Config_jo-166
-  - DE 💥Config_jo-167
-  - DE 💥Config_jo-168
-  - DE 💥Config_jo-169
-  - DE 💥Config_jo-170
-  - FASTLY 💥Config_jo-171
-  - SK 💥Config_jo-172
-  - DE 💥Config_jo-173
-  - DE 💥Config_jo-175
-  - FR 💥Config_jo-176
+  - DE 💥Config_jo-156
+  - NL 💥Config_jo-157
+  - CLOUDFLARE 💥Config_jo-159
+  - IE 💥Config_jo-162
+  - NL 💥Config_jo-163
+  - DE 💥Config_jo-164
+  - DE 💥Config_jo-165
+  - DE 💥Config_jo-166
+  - RU 💥Config_jo-167
+  - IE 💥Config_jo-168
+  - IE 💥Config_jo-169
+  - FR 💥Config_jo-171
+  - RU 💥Config_jo-172
+  - RU 💥Config_jo-173
+  - RU 💥Config_jo-174
+  - US 💥Config_jo-175
+  - DE 💥Config_jo-176
   - FR 💥Config_jo-177
-  - FR 💥Config_jo-178
-  - FR 💥Config_jo-179
-  - GB 💥Config_jo-180
-  - GB 💥Config_jo-181
-  - GB 💥Config_jo-182
-  - FR 💥Config_jo-183
+  - DE 💥Config_jo-178
+  - CLOUDFLARE 💥Config_jo-182
+  - CLOUDFLARE 💥Config_jo-183
   - DE 💥Config_jo-184
-  - IR 💥Config_jo-185
-  - CLOUDFLARE 💥Config_jo-186
-  - US 💥Config_jo-187
+  - DE 💥Config_jo-185
+  - DE 💥Config_jo-186
   - DE 💥Config_jo-189
-  - DE 💥Config_jo-190
-  - US 💥Config_jo-191
-  - US 💥Config_jo-192
-  - SK 💥Config_jo-193
-  - AT 💥Config_jo-194
-  - US 💥Config_jo-195
-  - US 💥Config_jo-196
-  - US 💥Config_jo-197
+  - FR 💥Config_jo-190
+  - FR 💥Config_jo-191
+  - GB 💥Config_jo-192
+  - FR 💥Config_jo-193
+  - RU 💥Config_jo-194
+  - RU 💥Config_jo-195
+  - DE 💥Config_jo-196
   - CLOUDFLARE 💥Config_jo-198
-  - JP 💥Config_jo-199
+  - DE 💥Config_jo-199
   - US 💥Config_jo-200
-  - IR 💥Config_jo-201
-  - CLOUDFLARE 💥Config_jo-202
-  - CA 💥Config_jo-203
+  - US 💥Config_jo-201
+  - DE 💥Config_jo-202
+  - GB 💥Config_jo-203
   - US 💥Config_jo-204
-  - FR 💥Config_jo-205
+  - US 💥Config_jo-205
+  - IR 💥Config_jo-206
+  - DE 💥Config_jo-207
+  - DE 💥Config_jo-208
+  - CA 💥Config_jo-209
+  - US 💥Config_jo-210
+  - CLOUDFLARE 💥Config_jo-211
+  - CLOUDFLARE 💥Config_jo-212
+  - JP 💥Config_jo-213
+  - US 💥Config_jo-214
+  - CLOUDFLARE 💥Config_jo-215
+  - US 💥Config_jo-216
+  - CA 💥Config_jo-217
+  - US 💥Config_jo-218
+  - US 💥Config_jo-219
+  - US 💥Config_jo-220
   url: https://www.gstatic.com/generate_204
   interval: 30
   tolerance: 50
